@@ -38,7 +38,7 @@ These are not three separate ideas — each one makes the others possible.
 
 **Rob Oudendijk** — Dutch electrical engineer, resident of Mitsue since 2012, core hardware developer for [Safecast](https://safecast.org).
 
-**Advisors:** Ray Ozzie (Blues) · San Poisson · Takuo Dome (Osaka Univ.) · Evin Zoet / Yoshiko Zoet-Suzuki (Transom) · Henry Takata (biomass) A **non-profit** is being established with residents, village leadership, foresters and academics.
+**Advisors:** Ray Ozzie (Blues) · Takuo Dome (Osaka Univ.) · Evin Zoet / Yoshiko Zoet-Suzuki (Transom) · Henry Takata (biomass) A **non-profit** is being established with residents, village leadership, foresters and academics.
 
 <div class="page-break"></div>
 

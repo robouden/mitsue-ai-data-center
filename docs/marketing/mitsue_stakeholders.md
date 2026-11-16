@@ -46,7 +46,6 @@
 | Name      | Role                                                                                                                                                                                                                                            |
 | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Ray Ozzie            | Creator of Lotus Notes; former Microsoft CSA; confirmed May 5 2026                                                                                                                                                                              |
-| San Poisson         | Project Manager                                                                                                                                                                                                                                 |
 | Takuo Dome          | Professor Emeritus, Osaka University · Director, Inochi Forum; specializes in history of economics and social innovation; confirmed |
 | Evin Zoet           | Co-Representative Director, Transom; confirmed 2026-06-16 |
 | Yoshiko Zoet-Suzuki | Co-Representative Director, Transom; confirmed 2026-06-16 |

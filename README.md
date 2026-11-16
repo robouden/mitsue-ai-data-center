@@ -146,7 +146,7 @@ A more detailed plan, including phase-by-phase deliverables, ROI framework, and 
 
 - Phase and funding-gate flowchart published (May 2026)
 
-- Advisory Board formed — Ray Ozzie (confirmed May 5, 2026), Takuo Dome, San Poisson, Evin Zoet, and Yoshiko Zoet-Suzuki (May 2026)
+- Advisory Board formed — Ray Ozzie (confirmed May 5, 2026), Takuo Dome, Evin Zoet, and Yoshiko Zoet-Suzuki (May 2026)
 
 - Work Breakdown Structure (WBS) and EVM baseline established — Baseline Rev 1 (May 2026)
 
@@ -204,7 +204,6 @@ A live working list is maintained in [`mitsue_todo.xlsx`](mitsue_todo.xlsx) (PDF
 
 - **Ray Ozzie** — Executive Chair, Blues
 - **Takuo Dome** — Professor, Osaka University · Chair, Inochi Kaigi Forum (いのち会議)
-- **San Poisson** — Project Manager
 - **Evin Zoet** — Co-Representative Director, Transom
 - **Yoshiko Zoet-Suzuki** — Co-Representative Director, Transom
 - **Henry Seiichi Takata** — SynTech Japan; biomass CHP advisor (Mie-ken plant operating experience)

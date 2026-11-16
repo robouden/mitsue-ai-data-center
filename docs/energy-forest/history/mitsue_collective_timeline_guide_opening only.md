@@ -35,7 +35,7 @@ The 100-Year Plan's own structure backs this pacing directly: it laid out its re
 
 1. When would be a relatively quieter time for Kinjo-san and the team?
 2. During that quieter period, could we arrange for you to meet a 15-year friend of mine who ran a biomass power plant in Mie Prefecture — the same colleague who worked with me on the data center we built in a closed school in Aizu?
-3. Have you and your team had a chance to watch the video from the Tenkawa site visit that San Poisson and I put together?
+3. Have you and your team had a chance to watch the video from the Tenkawa site visit that I put together?
 4. I still have a number of other questions. Would you prefer to go through them at our next meeting, or should I send them by email — whichever timing works best for you?
 
 ---

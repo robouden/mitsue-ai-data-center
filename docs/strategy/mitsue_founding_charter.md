@@ -98,7 +98,6 @@ The founding members of the organization are:
 ### 9. Advisors
 
 - **Ray Ozzie** — Executive Chair, Blues
-- **San Poisson** — Project Manager
 - **Takuo Dome** — Professor Emeritus, Osaka University · Director, Inochi Forum
 - **Evin Zoet** — Co-Representative Director, Transom
 - **Yoshiko Zoet-Suzuki** — Co-Representative Director, Transom

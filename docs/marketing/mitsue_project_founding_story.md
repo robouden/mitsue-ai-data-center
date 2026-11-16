@@ -72,7 +72,6 @@ The project is led by **Rob Oudendijk**, a Dutch electrical engineer born in the
 Advising and supporting the project are:
 
 - **[Ray Ozzie](https://en.wikipedia.org/wiki/Ray_Ozzie)** — Executive Chair, Blues
-- **San Poisson** — Project Manager
 - **Takuo Dome** — Professor Emeritus, Osaka University · Director, Inochi Forum
 - **Evin Zoet** — Co-Representative Director, Transom
 - **Yoshiko Zoet-Suzuki** — Co-Representative Director, Transom
