@@ -1,4 +1,9 @@
-<!-- Version: v1.0 | Last modified: 2026-11-16 -->
+<!-- Version: v1.1 | Last modified: 2026-11-16 -->
+<style>
+html { font-size: 10.5px !important; }
+body { line-height: 1.3 !important; }
+p, ul, ol, table { margin: 5px 0 !important; }
+</style>
 
 # Uda Forest Cooperative: Ways We Could Work Together (One-Page Summary)
 
@@ -24,7 +29,7 @@ I am a Dutch electrical engineer who has lived in Mitsue Village since 2012. We 
 - We are also asking Uda City (Agriculture and Forestry Division, Commerce and Industry Division) for introductions and support.
 
 ## What I would like to ask today
-1. How much residue and unused wood do you produce each year, and where does it go now?
+1. How much residue and unused wood a year, and where does it go (biomass chip buyer, price)?
 2. How much heat do your drying and heat-compression processes use?
 3. How is the former Uchimaki Elementary School site used (lease terms, free buildings or space)?
 4. What form of cooperation would feel comfortable for you?

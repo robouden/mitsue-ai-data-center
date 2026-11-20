@@ -38,7 +38,9 @@
       "mcp__claude-in-chrome__browser_batch",
       "ClaudeInChromeDomain(www.pref.nara.lg.jp)",
       "ClaudeInChromeDomain(www.vill.mitsue.nara.jp)",
-      "ClaudeInChromeDomain(i-t-o.jp)"
+      "ClaudeInChromeDomain(i-t-o.jp)",
+      "ClaudeInChromeDomain(www.kansai-td.co.jp)",
+      "ClaudeInChromeDomain(www.vill.soni.nara.jp)"
     ],
     "additionalDirectories": [
       "/tmp/mitsue_pdf"
