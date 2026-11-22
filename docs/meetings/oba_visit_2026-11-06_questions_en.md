@@ -43,6 +43,7 @@ Preparatory research only. No contract or partnership exists with the village or
 | B9 | Typical stumpage price; who receives the log-sale income? | |
 | B10 | Clear-cut size limits; may we replant with broadleaf/kiri, and what subsidy per ha; deer-fence subsidy | |
 | B11 | Nearby buyers and prices for A and B logs (plywood/pulp) | |
+| B12 | Fallow fields (休耕地) to kiri fields: Yamauchi-san says he has discussed this with the village office. Is there a program/subsidy, a list of fallow plots, and conditions (not wet/marshy ground)? | Source: Yamauchi LINE 2026-11-22 |
 
 ## Bring
 

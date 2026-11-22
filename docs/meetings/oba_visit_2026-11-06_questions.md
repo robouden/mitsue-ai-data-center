@@ -10,7 +10,7 @@
   .page-break { page-break-after: always; break-after: page; height: 0; margin: 0; padding: 0; }
 </style>
 
-<p align="right">Version: v1.1 | Last modified: 2026-11-03</p>
+<p align="right">Version: v1.1 | Last modified: 2026-11-22</p>
 
 # 大場様 面談メモ / Oba-san visit — 2026-11-06 (Fri) 10:30 (confirmed 10/28), 御杖村役場 産業建設課
 
@@ -54,3 +54,4 @@
 | B9 | 立木代の相場、素材販売収入は誰に入りますか | Typical stumpage price; who receives the log-sale income | |
 | B10 | 皆伐の面積制限（伐採造林届）、スギ以外（広葉樹・桐）への植替えの可否と補助額、獣害柵の補助 | Clear-cut size limits; may we replant with broadleaf/kiri and what subsidy per ha; deer-fence subsidy | |
 | B11 | 近隣のA材・B材（合板・パルプ）の買い手と価格 | Nearby buyers/prices for A and B logs (plywood/pulp) | |
+| B12 | 休耕地（畑・田）の桐畑化：山内さんが役場と相談済みとのこと。制度・補助、対象休耕地の一覧、条件（湿地は不可）は？ | Fallow fields to kiri: Yamauchi says discussed w/ village office; program/subsidy, plot list, conditions (not wet ground)? | Source: Yamauchi LINE 2026-11-22 |
