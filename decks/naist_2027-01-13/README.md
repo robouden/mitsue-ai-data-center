@@ -1,6 +1,18 @@
-<p align="right">Version: v0.6 | Last modified: 2026-11-09</p>
+<p align="right">Version: v0.7 | Last modified: 2026-11-26</p>
 
 # NAIST seminar, 13 Jan 2027: slide deck
+
+## v0.7 (current): one combined talk, 17 slides
+
+`Mitsue_NAIST_Seminar_v0.7.pptx` / `.pdf`. 1 joint title, 2-7 James, 8-16 Rob, 17 shared closing (James's question returns).
+Shared style: James's washi paper, painted mountains, kanji stamps, framed photos; v0.6 fonts, italic headlines and graphics; growing-forest progress bar.
+Build: `python3 src/restyle_jh.py` (fonts on James's file), then `python3 src/build_deck_v07.py`. Rebuilding overwrites hand edits in v0.7.
+The PDF preview was rendered in LibreOffice.
+
+Open: forest cover 88% (slide 6) vs ~93% (slide 8); check James's 86% "ready to harvest"; James to approve slide 7 handover line and the speaker links on slides 2-6; update speaker-note hand-off cues.
+
+The sections below describe v0.6 and earlier.
+
 
 Working deck for the 40-minute NAIST seminar. **20 slides: James Hill 1–10 (history), Rob Oudendijk 11–20.** The two presenters refer to each other's slides (tags like `→ ROB · 12`, `← JAMES · 9`, and `ASK` prompts), so the talk is a conversation. Hand-off cues are in the speaker notes. Kinjo-san is not presenting (decided 2026-11-09).
 
