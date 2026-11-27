@@ -1,4 +1,4 @@
-<!-- Version: v1.9 | Last modified: 2026-10-16 -->
+<!-- Version: v1.10 | Last modified: 2026-11-24 -->
 
 # Biomass CHP — Maker Shortlist
 
@@ -89,6 +89,17 @@ as a placeholder.
 > **Imported — benchmark-only, not for procurement:** FORTES Energy (Latvia; 0.14–1.2 MWe
 > gasification CHP, new Tokyo entity), Spanner Re² and Burkhardt (Germany; e.g. V3.90 module).
 > Useful for spec comparison; do not meet the Japanese-manufacturer requirement.
+
+### Austrian shortlist — Floyd and Urbas (added 2026-11-24)
+
+Per Sasauchi Kenichi (Peo-Bio, ex-Chugai Ro gasification lead; independent evaluator who sells no equipment) and Henry Takata, on the 2026-11-24 call: many European makers are now bankrupt (cf. Entrenco, 2026-04), and **Floyd and Urbas** are the two to focus on. Both are Austrian, so this is a **learning/benchmark track, not procurement**, unless a pilot exception is justified (see the prototype choice above).
+
+| Maker | Tech / scale | Fuel spec | Japan footprint | Notes |
+|---|---|---|---|---|
+| **Floyd Bioenergy (AT)** — F60 TC | Fixed-bed gasifier + gas engine; **80 kWe (modulates ~45–80 kWe) / 158 kWth** per unit; ~3 kg/h biochar | Chips ≤15% moisture (multi-unit plants dry 50% → 10%) | Peo-Bio partner; supplied the 1 MWe plant in Tokamachi, Niigata (Peo-Bio = operator's technical advisor). Peo-Bio quotes DRS-125 dryer ≈ ¥15M, full system ≈ ¥35M. | **Only candidate whose range reaches our ~50 kWe prototype.** Claim **≈62 kg/h per unit** (page says 62; Sasauchi said 64). Implies ≈27–30% electrical, ≈82–89% total (LHV, 10–15% moisture), consistent but at the optimistic end. Datasheet only; no efficiency, no gross/net statement, no field data on the page. Source: [floyd-bioenergy.at/projects](https://www.floyd-bioenergy.at/projects/) |
+| **Urbas Energietechnik (AT)** | Fixed-reactor gasifier + gas engine; 150–450 kWe modules (150 kWe ≈ 27% el / 310 kWth) | Chips 5–15% moisture, 4.2–4.8 kWh/kg | Aritagawa, Wakayama (2 × 450 kWe, SymEnergy, done 2022-10); Aso, Kumamoto (2 × 450 kWe, planned 2025) | Matches the later 0.5–1 MWe phase, not the prototype. Site-visit research: `urbas_japan_plants_research_2026-10-23.md`. |
+
+**To verify with Floyd:** 80 kWe gross or net; measured kg/h and kWh over ≥12 months at a reference site; chip moisture used in the test; tar, maintenance and biochar record; Japanese service and parts channel.
 
 ---
 
