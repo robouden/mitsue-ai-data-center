@@ -1,8 +1,13 @@
-<p align="right">Version: v0.7 | Last modified: 2026-11-26</p>
+<p align="right">Version: v0.8 | Last modified: 2026-11-29</p>
 
 # NAIST seminar, 13 Jan 2027: slide deck
 
-## v0.7 (current): one combined talk, 17 slides
+## v0.8 (current)
+
+`Mitsue_NAIST_Seminar_v0.8.pptx` / `.pdf` = v0.7 + more trees, OMU and NAIST logos on slide 17. Build: `python3 src/add_logos_v08.py` (from v0.7). Logos from the official websites.
+Open: get permission to use the logos (more trees especially).
+
+## v0.7: one combined talk, 17 slides
 
 `Mitsue_NAIST_Seminar_v0.7.pptx` / `.pdf`. 1 joint title, 2-7 James, 8-16 Rob, 17 shared closing (James's question returns).
 Shared style: James's washi paper, painted mountains, kanji stamps, framed photos; v0.6 fonts, italic headlines and graphics; growing-forest progress bar.
