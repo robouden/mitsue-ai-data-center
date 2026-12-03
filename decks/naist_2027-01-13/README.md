@@ -1,8 +1,16 @@
-<p align="right">Version: v0.8 | Last modified: 2026-11-29</p>
+<p align="right">Version: v0.10 | Last modified: 2026-12-03</p>
 
 # NAIST seminar, 13 Jan 2027: slide deck
 
-## v0.8 (current)
+## v0.10 (current): 18 slides
+
+`Mitsue_NAIST_Seminar_v0.10.pptx` / `.pdf` = v0.9 + new slide 8 "Hello! I'm Rob" (mirrors James's hello slide; newborn 1958 photo restored; caption "We are all born without clothes..."), so the James to Rob handover is explicit. James's last slide now says "Now over to Rob". Rob's old slides 8-17 are now 9-18; counters, "→ ROB · n" tags, notes and the progress bar (18 trees) updated. Build: `python3 src/add_intro_v010.py` (from v0.9). Open: Rob to edit the three bullets on slide 8 (draft wording); James's slide 4 text overflows in the LibreOffice render (his file, check in PowerPoint).
+
+## v0.9
+
+`Mitsue_NAIST_Seminar_v0.9.pptx` = v0.8 + biodiversity emphasis requested by James (3 Dec): plantation (few species, little food) vs mixed native broadleaf, on slides 9, 11, 12 plus speaker notes. Build: `python3 src/edit_v09.py`. Open: James to supply a citable biodiversity comparison and Totman page refs; the village deer/boar budget (~¥5M/yr) in the slide 9 notes is unverified.
+
+## v0.8
 
 `Mitsue_NAIST_Seminar_v0.8.pptx` / `.pdf` = v0.7 + more trees, OMU and NAIST logos on slide 17. Build: `python3 src/add_logos_v08.py` (from v0.7). Logos from the official websites.
 Open: get permission to use the logos (more trees especially).
