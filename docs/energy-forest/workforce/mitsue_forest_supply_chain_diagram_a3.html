@@ -1,153 +1,46 @@
-<!-- File: mitsue_forest_supply_chain_diagram_a3.html | Version: v1.3 | Last modified: 2026-10-24 -->
+<!-- File: mitsue_forest_supply_chain_diagram_a3.html | Version: v1.5 | Last modified: 2026-12-04 -->
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Mitsue Forest Supply Chain - What We Currently Have</title>
-<script src="../../../tools/mermaid.min.js"></script>
+<html lang="en"><head><meta charset="UTF-8"><title>Mitsue Forest Supply Chain - What We Currently Have</title>
 <style>
-  * { box-sizing: border-box; }
-  @page { size: 420mm 297mm; margin: 0; }
-  html, body { width: 420mm; margin: 0; padding: 0; }
-  body { font-family: 'Noto Sans CJK JP','Hiragino Sans','Helvetica Neue',Arial,sans-serif; color:#1a202c; background:#fff; }
-  .page { width:420mm; height:297mm; padding:9mm 12mm 9mm; display:flex; flex-direction:column; }
-  .header { border-bottom:2px solid #1a365d; padding-bottom:3mm; display:flex; justify-content:space-between; align-items:flex-end; }
-  h1 { font-size:26px; color:#1a365d; margin:0; }
-  .sub { color:#4a5568; font-size:13px; margin-top:1.5mm; }
-  .meta { font-size:11px; color:#a0aec0; text-align:right; }
-  .legend { display:flex; gap:9mm; font-size:12px; color:#4a5568; margin:3mm 0 1mm; }
-  .lg::before { content:''; display:inline-block; width:14px; height:10px; margin-right:5px; vertical-align:middle; border-radius:2px; }
-  .l0::before { background:#2f6f4f; }
-  .l1::before { background:#4a4a4a; border:1.5px dashed #999; }
-  .l2::before { background:#3a4f7a; border:1.5px dashed #22315c; }
-  .l3::before { background:repeating-linear-gradient(90deg,#4a5568 0 4px,transparent 4px 7px); height:2px; }
-  .diagram { flex:1; min-height:0; min-width:0; text-align:center; overflow:hidden; border:1px solid #e2e8f0; border-radius:5px; margin:2mm 0; }
-  .main { flex:1; min-height:0; display:flex; gap:5mm; margin:2mm 0; }
-  .main .diagram { margin:0; }
-  .qbox { flex:0 0 88mm; border:1px solid #e2e8f0; border-radius:5px; padding:4mm 5mm; background:#f7fafc; overflow:hidden; }
-  .qbox h2 { font-size:15px; color:#1a365d; margin:0 0 1.5mm; }
-  .qbox ol { margin:0; padding-left:0; list-style:none; font-size:12.5px; line-height:1.45; counter-reset:q; }
-  .qbox li { break-inside:avoid; margin-bottom:3mm; counter-increment:q; }
-  .qbox li::before { content:counter(q) '. '; font-weight:700; color:#1a365d; }
-  .foot { font-size:10px; color:#718096; margin-top:3mm; }
-</style>
-</head>
-<body>
-<div class="page">
-  <div class="header"><div><h1>Mitsue Forest Supply Chain - What We Currently Have</h1><div class="sub">From forest owners to buyers and the future CHP / AI data center. Green = confirmed, grey dashed = unknown or unconfirmed, blue dashed = future.</div></div><div class="meta">Version: v1.3 | Last modified: 2026-10-24</div></div>
-  <div class="legend"><span class="lg l0">Solid box = confirmed fact</span><span class="lg l1">Dashed grey = unknown / unconfirmed</span><span class="lg l2">Dashed blue = future (not built)</span><span class="lg l3">Dashed arrow = unconfirmed or proposed</span></div>
-  <div class="main"><div class="diagram"><pre class="mermaid">
-flowchart TD
-    own1["Private landowners<br/>over 90% of ~7,051 ha"]
-    own2["Common-use 財産区・入会 ?<br/>no Mitsue record - only Tenkawa's<br/>洞川財産区 found"]
-    own3["Village-owned 村有林 ?<br/>asked Mitsue Kanko 2026-08-05,<br/>still unanswered"]
-
-    forest["Mitsue forest ~7,051 ha<br/>sugi/hinoki, postwar plantation"]
-
-    own1 --> forest
-    own2 -.-> forest
-    own3 -.-> forest
-
-    vh["Village hall 産業建設課<br/>伐採届 = notification only, not a permit;<br/>picks operators for village-funded thinning<br/>and 村有林 (how: asked 2026-10-09)"]
-    forest --> vh
-
-    coopcrew["森林組合 field crew<br/>2 people, avg age ~33"]
-    yamaguchi["Independent harvester<br/>confirmed active - 自伐型林業,<br/>協力隊 forestry division,<br/>ad hoc, owner-commissioned;<br/>sells to Misugi market;<br/>declines to be a fuel supplier"]
-    tokuda["徳田林産 Tokuda Rinsan<br/>HQ 神末; 7 staff + 15 temp;<br/>buys land and timber, sells direct<br/>to mills and markets (Sakurai);<br/>Mie office 2018; no village tie found;<br/>met 2026-10-24, role TBD"]
-    yamauchi["Private landowner (Yamauchi, SANSEI)<br/>15 ha parcel, kiri planting wish;<br/>possible fast start for prototype,<br/>not enough for later phases - TBD"]
-    iino["飯野美創 Iino Bisou (飯野瑛司)<br/>harvester / transporter, 土屋原;<br/>met 2026-10; reportedly linked to<br/>Kimura and Yamaguchi (unconfirmed)"]
-    otherindep["Other independent harvesters<br/>10+ (his estimate, unverified)"]
-    miesup["Mie-side operators (Misugi) ?<br/>unverified"]
-    corps["地域おこし協力隊 自伐型林業 trainees<br/>max 3-yr term - 0 hires<br/>last 2 years"]
-    loan["Village machinery loan<br/>backhoe + dump truck,<br/>post-term, max 5 yr, 1,000 yen/day"]
-
-    forest --> coopcrew
-    forest --> yamaguchi
-    forest -.-> tokuda
-    forest -.-> yamauchi
-    forest -.-> iino
-    forest -.-> otherindep
-    forest -.-> corps
-    corps -.-> loan
-    loan -.-> yamaguchi
-    vh -->|"village-funded thinning"| coopcrew
-    vh -.-> tokuda
-
-    leftover["Left in the forest<br/>~66 ha/yr thinned but only<br/>~120-300 m3/yr recovered"]
-    coopcrew -->|thinning| leftover
-
-    mill["牛峠工場<br/>coop chip/dry processing centre"]
-    coopcrew -->|"~120-300 m3/yr"| mill
-    yamauchi -.->|"possible prototype wood - TBD"| mill
-
-    gate["PROPOSAL: open-gate fuel yard<br/>any operator delivers C/D wood<br/>to spec at a posted gate price;<br/>coop = processor and buyer"]
-    otherindep -.-> gate
-    iino -.-> gate
-    tokuda -.-> gate
-    miesup -.-> gate
-    gate -.-> mill
-
-    machine["PROPOSAL: shared harvester pool<br/>Komatsu 901XC or 931XC trial;<br/>owner open: village, NGO or coop;<br/>equal terms for all operators"]
-    machine -.-> coopcrew
-    machine -.-> otherindep
-    machine -.-> iino
-    vh -.-> machine
-
-    misugi["Misugi log market 西垣林業<br/>buys his logs"]
-    yamaguchi --> misugi
-    tokuda -.-> sakurai["Sakurai timber market<br/>and large sawmills"]
-    yamamoto["山本製材所 sawmill, 神末<br/>status and volume unknown"]
-    forest -.-> yamamoto
-
-    niwa["丹羽製材 Niwa mill<br/>existing pulp-chip buyer -<br/>wrong spec for CHP fuel"]
-    coopcrew -.-> niwa
-
-    mill --> gA["A材 sawlog ~22%"]
-    mill --> gB["B材 plywood-grade ~54%<br/>contested"]
-    mill --> gCD["C/D材 chip/fuel ~24%"]
-
-    sawmkt["Sawlog market<br/>buyer unknown"]
-    plymkt["Plywood/pulp buyer<br/>unknown"]
-    onsen["姫石の湯 onsen<br/>already receives wood from the coop<br/>(grade and volume unverified)"]
-    othersup["Other wood suppliers to the onsen ?<br/>one local view: coop cannot supply<br/>enough (not verified)"]
-    chp["Future CHP fuel<br/>plant not yet built"]
-    dc["AI data center, co-located<br/>pulls CHP electricity 24/7<br/>behind-the-meter, ~18 kW pilot<br/>= only ~2% of CHP output"]
-    grid["Grid export via FIP<br/>Kansai T&D, market price + premium<br/>grid pre-consultation needed"]
-    dry["CHP heat dries chips<br/>at 牛峠工場, feeds fuel loop"]
-    compute["Compute revenue<br/>funds crew and equipment"]
-
-    gA -.-> sawmkt
-    gB -.-> plymkt
-    gB -.-> chp
-    gCD -.-> chp
-    gA -.->|"wood, grade per Rob observation"| onsen
-    gB -.->|"wood, grade per Rob observation"| onsen
-    othersup -.-> onsen
-    chp -.->|heat| dry
-    chp -.->|"electricity, first call"| dc
-    chp -.->|"electricity, remainder"| grid
-    dc -.-> compute
-
-    classDef known fill:#2f6f4f,stroke:#1a4530,stroke-width:1.4px,color:#ffffff
-    classDef unknown fill:#4a4a4a,stroke:#999999,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
-    classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
-
-    class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi known
-    class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi unknown
-    class chp,dc,grid,dry,compute,gate,machine future
-</pre></div>
-  <div class="qbox"><h2>Open questions</h2><ol><li><b>Village-owned forest (村有林)?</b> Asked 2026-08-05, no answer.</li><li><b>Common-use land (財産区・入会)?</b> No Mitsue record; only Tenkawa confirmed.</li><li><b>Where does wood go?</b> Yamaguchi to Misugi market; Tokuda to mills and Sakurai market (its own site); coop flows unverified.</li><li><b>Who else is active?</b> 10+ independents (his estimate); 山本製材所 (神末) status unknown; Mie-side operators unverified.</li><li><b>Does Tokuda cut inside Mitsue,</b> or mostly Mie and Sakurai? Asked Ohba-san 2026-10-09 (awaiting reply).</li><li><b>How are operators chosen</b> for village-funded thinning and 村有林? Asked 2026-10-09.</li><li><b>Owners:</b> any group or owner-intent survey results? Coop member count and forest area? Asked 2026-10-09.</li><li><b>Coop finances:</b> no document seen; "coop in trouble" is a hypothesis only.</li><li><b>Onsen wood:</b> which grades and volumes, and from whom besides the coop?</li><li><b>B-grade destination</b> (plywood buyer or CHP fuel) sets real CHP fuel volume.</li><li><b>Proposals to test with the coop:</b> open-gate yard, shared harvester and who owns it.</li></ol></div></div>
-  <div class="foot">Grade split (A 22% / B 54% / C-D 24%) is from a larch study, not Mitsue. Not shown: felling notices (伐採届), 森林経営計画, subsidies and the forest environment tax. Onsen heat cannot be piped from 牛峠工場. Internal working draft.</div>
+*{box-sizing:border-box}@page{size:420mm 297mm;margin:0}
+html,body{width:420mm;margin:0;padding:0}
+body{font-family:'Noto Sans CJK JP','Hiragino Sans','Helvetica Neue',Arial,sans-serif;color:#1a202c;background:#fff}
+.page{width:420mm;height:297mm;padding:8mm 10mm 7mm;display:flex;flex-direction:column}
+.header{border-bottom:2px solid #1a365d;padding-bottom:2.5mm;display:flex;justify-content:space-between;align-items:flex-end}
+h1{font-size:28px;color:#1a365d;margin:0}.sub{color:#4a5568;font-size:14px;margin-top:1mm}.meta{font-size:11px;color:#a0aec0}
+.legend{display:flex;gap:9mm;font-size:13px;color:#4a5568;margin:2.5mm 0 2mm}
+.lg::before{content:'';display:inline-block;width:16px;height:11px;margin-right:6px;vertical-align:middle;border-radius:2px}
+.l0::before{background:#2f6f4f}.l1::before{background:#4a4a4a;border:1.5px dashed #999}.l2::before{background:#3a4f7a;border:1.5px dashed #22315c}
+.l3::before{background:repeating-linear-gradient(90deg,#4a5568 0 4px,transparent 4px 7px);height:2px}
+#board{position:relative;flex:1;min-height:0;display:flex;gap:62px;padding:0 2px}
+.cs{padding:0 6px;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;gap:11px}.col{flex:1;display:flex;flex-direction:column;gap:6px;min-width:0;position:relative;z-index:2}
+.ch{font-size:12.5px;font-weight:700;color:#1a365d;text-align:center;border-bottom:2px solid #cbd5e0;padding:2px 0 3px;letter-spacing:.02em}
+.card{flex:1;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:6px;padding:4px 7px;font-size:12px;line-height:1.28;color:#fff;border:2px solid;max-height:92px}
+.card.k{background:#2f6f4f;border-color:#1a4530}.card.u{background:#4a4a4a;border-color:#999;border-style:dashed}.card.f{background:#3a4f7a;border-color:#22315c;border-style:dashed}
+#svg{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.qbox{margin-top:3mm;border-top:2px solid #1a365d;padding-top:2mm}
+.qbox h2{font-size:15px;color:#1a365d;margin:0 0 1.5mm}
+.qbox ol{margin:0;padding:0;list-style:none;font-size:12.5px;line-height:1.38;column-count:3;column-gap:9mm;counter-reset:q}
+.qbox li{break-inside:avoid;margin-bottom:1.6mm;counter-increment:q}.qbox li::before{content:counter(q) '. ';font-weight:700;color:#1a365d}
+.foot{font-size:10.5px;color:#718096;margin-top:2mm}
+</style></head><body><div class="page">
+<div class="header"><div><h1>Mitsue Forest Supply Chain - What We Currently Have</h1><div class="sub">From forest owners to buyers and the future CHP / AI data center. Green = confirmed, grey dashed = unknown or unconfirmed, blue dashed = future.</div></div><div class="meta">Version: v1.5 | Last modified: 2026-12-04</div></div><div class="legend"><span class="lg l0">Solid box = confirmed fact</span><span class="lg l1">Dashed grey = unknown / unconfirmed</span><span class="lg l2">Dashed blue = future (not built)</span><span class="lg l3">Dashed arrow = unconfirmed or proposed</span></div>
+<div id="board"><svg id="svg"></svg><div class="col" style="flex:0.95"><div class="ch">1. OWNERS</div><div class="cs"><div class="card k" id="own1">Private landowners<br/>over 90% of ~7,051 ha</div><div class="card u" id="own2">Common land 財産区・入会 ?<br/>no Mitsue record</div><div class="card u" id="own3">Village forest 村有林 ?<br/>asked 2026-08-05, no answer</div><div class="card u" id="yamauchi">Yamauchi (SANSEI)<br/>15 ha, kiri wish;<br/>prototype wood, TBD</div></div></div><div class="col" style="flex:1.0"><div class="ch">2. FOREST AND RULES</div><div class="cs"><div class="card k" id="forest">Mitsue forest ~7,051 ha<br/>sugi/hinoki plantation</div><div class="card u" id="vh">Village hall 産業建設課<br/>伐採届 = notice only;<br/>picks operators for<br/>village-funded thinning</div></div></div><div class="col" style="flex:1.2"><div class="ch">3. OPERATORS</div><div class="cs"><div class="card k" id="coopcrew">森林組合 field crew<br/>2 people, avg age ~33</div><div class="card k" id="yamaguchi">Yamaguchi: independent<br/>自伐型 harvester, ad hoc;<br/>not a fuel supplier</div><div class="card k" id="tokuda">徳田林産 Tokuda Rinsan<br/>7 staff + 15 temp;<br/>sells direct to mills;<br/>role TBD</div><div class="card u" id="iino">飯野美創 Iino Bisou<br/>harvester/transporter,<br/>土屋原 (unconfirmed ties)</div><div class="card u" id="otherindep">Other independents 10+<br/>and Mie-side (Misugi)<br/>operators, unverified</div><div class="card u" id="corps">協力隊 自伐型 trainees:<br/>0 hires in 2 years; village<br/>machinery loan 1,000 yen/day</div><div class="card f" id="machine">PROPOSAL: shared<br/>harvester pool<br/>(Komatsu 901XC/931XC)</div></div></div><div class="col" style="flex:1.0"><div class="ch">4. PROCESSING AND MARKETS</div><div class="cs"><div class="card k" id="mill">牛峠工場<br/>coop chip/dry centre</div><div class="card k" id="leftover">Left in forest<br/>~66 ha/yr thinned,<br/>only 120-300 m3/yr out</div><div class="card k" id="misugi">Misugi log market<br/>西垣林業</div><div class="card u" id="sakurai">Sakurai market and<br/>large sawmills</div><div class="card u" id="yamamoto">山本製材所 sawmill<br/>status unknown</div><div class="card u" id="niwa">丹羽製材 Niwa mill<br/>pulp chips; wrong spec<br/>for CHP fuel</div><div class="card f" id="gate">PROPOSAL: open-gate<br/>fuel yard, posted<br/>gate price for C/D wood</div></div></div><div class="col" style="flex:0.8"><div class="ch">5. GRADES</div><div class="cs"><div class="card k" id="gA">A材 sawlog ~22%</div><div class="card k" id="gB">B材 plywood ~54%<br/>contested</div><div class="card k" id="gCD">C/D材 chip/fuel ~24%</div></div></div><div class="col" style="flex:1.25"><div class="ch">6. BUYERS AND FUEL CHANNELS</div><div class="cs"><div class="card u" id="sawmkt">Sawlog, plywood and<br/>pulp buyers: unknown</div><div class="card u" id="onsen">姫石の湯 onsen<br/>gets coop wood now<br/>(grade, volume unverified)</div><div class="card u" id="othersup">Other onsen wood<br/>suppliers ? (unverified)</div><div class="card u" id="sojitz">双日建材 Sojitz BM<br/>pres. 坂下 勲; sole fuel<br/>contract for SymEnergy<br/>Aritagawa; organises coops</div><div class="card u" id="narafee">Nara coop channel as<br/>organiser ? HYPOTHESIS:<br/>fee like Sojitz, unverified</div><div class="card u" id="yoshino">吉野発電所 Yoshino 6.5 MW<br/>Clean Energy Nara (coops +<br/>I・T・O); far from Mitsue</div></div></div><div class="col" style="flex:0.9"><div class="ch">7. CHP AND COMPUTE (future)</div><div class="cs"><div class="card f" id="chp">Future CHP<br/>plant not yet built</div><div class="card f" id="dc">AI data center<br/>~18 kW pilot = ~2%<br/>of CHP output, 24/7</div><div class="card f" id="grid">Grid export (FIP)<br/>Kansai T&D; pre-consult<br/>needed</div><div class="card f" id="dry">CHP heat dries chips<br/>at 牛峠工場</div><div class="card f" id="compute">Compute revenue<br/>funds crew + equipment</div></div></div></div>
+<div class="qbox"><h2>Open questions</h2><ol><li><b>Village-owned forest (村有林)?</b> Asked 2026-08-05, no answer.</li><li><b>Common-use land (財産区・入会)?</b> No Mitsue record; only Tenkawa confirmed.</li><li><b>Where does wood go?</b> Yamaguchi to Misugi market; Tokuda to mills and Sakurai market (its own site); coop flows unverified.</li><li><b>Who else is active?</b> 10+ independents (his estimate); 山本製材所 (神末) status unknown; Mie-side operators unverified.</li><li><b>Does Tokuda cut inside Mitsue,</b> or mostly Mie and Sakurai? Asked Ohba-san 2026-10-09 (awaiting reply).</li><li><b>How are operators chosen</b> for village-funded thinning and 村有林? Asked 2026-10-09.</li><li><b>Owners:</b> any group or owner-intent survey results? Coop member count and forest area? Asked 2026-10-09.</li><li><b>Coop finances:</b> no document seen; "coop in trouble" is a hypothesis only.</li><li><b>Onsen wood:</b> which grades and volumes, and from whom besides the coop?</li><li><b>B-grade destination</b> (plywood buyer or CHP fuel) sets real CHP fuel volume.</li><li><b>Nara coop as Yoshino (6.5 MW) co-partner?</b> Far from Mitsue. Does its channel charge an organising fee, like 双日建材 (Sojitz BM, pres. 坂下 勲) for SymEnergy's Aritagawa plant? Gut feeling only; ask fee and terms via Kadoma-san; or run our own gate yard?</li><li><b>Proposals to test with the coop:</b> open-gate yard, shared harvester and who owns it.</li></ol></div>
+<div class="foot">Grade split (A 22% / B 54% / C-D 24%) is from a larch study, not Mitsue. Not shown: felling notices (伐採届), 森林経営計画, subsidies and the forest environment tax. Onsen heat cannot be piped from 牛峠工場. Internal working draft.</div>
 </div>
 <script>
-  mermaid.initialize({ startOnLoad:false, theme:'default', themeVariables:{ fontFamily:"'Noto Sans CJK JP','Hiragino Sans',Arial,sans-serif" }, flowchart:{ curve:'basis', nodeSpacing:10, rankSpacing:30 } });
-  mermaid.init(undefined, document.querySelectorAll('pre.mermaid'));
-  (function () {
-    var c=document.querySelector('.diagram'), svg=c.querySelector('svg'); if(!svg) return;
-    var vb=(svg.getAttribute('viewBox')||'').split(/\s+/).map(Number); if(vb.length<4) return;
-    var s=Math.min(c.clientWidth/vb[2], c.clientHeight/vb[3]);
-    svg.style.width=(vb[2]*s)+'px'; svg.style.height=(vb[3]*s)+'px'; svg.style.maxWidth='none'; svg.style.display='block'; svg.style.margin='0 auto';
-  })();
-</script>
-</body>
-</html>
+var EDGES=[["own1", "-->", "forest", ""], ["own2", "-.->", "forest", ""], ["own3", "-.->", "forest", ""], ["yamauchi", "-.->", "forest", ""], ["forest", "-->", "vh", ""], ["vh", "-->", "coopcrew", "village-funded thinning"], ["vh", "-.->", "tokuda", ""], ["vh", "-.->", "machine", ""], ["forest", "-->", "coopcrew", ""], ["forest", "-->", "yamaguchi", ""], ["forest", "-.->", "tokuda", ""], ["forest", "-.->", "iino", ""], ["forest", "-.->", "otherindep", ""], ["forest", "-.->", "corps", ""], ["corps", "-.->", "yamaguchi", ""], ["machine", "-.->", "coopcrew", ""], ["coopcrew", "-->", "mill", "120-300 m3/yr"], ["coopcrew", "-->", "leftover", ""], ["coopcrew", "-.->", "niwa", ""], ["yamaguchi", "-->", "misugi", ""], ["tokuda", "-.->", "sakurai", ""], ["forest", "-.->", "yamamoto", ""], ["otherindep", "-.->", "gate", ""], ["iino", "-.->", "gate", ""], ["tokuda", "-.->", "gate", ""], ["gate", "-.->", "mill", ""], ["mill", "-->", "gA", ""], ["mill", "-->", "gB", ""], ["mill", "-->", "gCD", ""], ["gA", "-.->", "sawmkt", ""], ["gB", "-.->", "sawmkt", ""], ["gA", "-.->", "onsen", ""], ["gB", "-.->", "onsen", ""], ["othersup", "-.->", "onsen", ""], ["coopcrew", "-.->", "narafee", ""], ["sojitz", "-.->", "narafee", "same model?"], ["gCD", "-.->", "narafee", ""], ["narafee", "-.->", "yoshino", "long haul"], ["gCD", "-.->", "chp", ""], ["gB", "-.->", "chp", ""], ["chp", "-.->", "dc", "first call"], ["chp", "-.->", "grid", "remainder"], ["chp", "-.->", "dry", "heat"], ["dc", "-.->", "compute", ""]];
+function draw(){var b=document.getElementById('board'),br=b.getBoundingClientRect(),svg=document.getElementById('svg'),o='';
+o+='<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#4a5568"/></marker></defs>';
+EDGES.forEach(function(e){var A=document.getElementById(e[0]).getBoundingClientRect(),B=document.getElementById(e[2]).getBoundingClientRect(),d,mx,my;
+var dash=e[1]=='-.->'?' stroke-dasharray="6 4"':'';
+if(Math.abs(A.left-B.left)<5){var up=B.top<A.top;var x=A.left-br.left+A.width*0.5+(up?-18:18),y1=up?A.top-br.top:A.bottom-br.top,y2=up?B.bottom-br.top:B.top-br.top;
+d='M'+x+','+y1+' L'+x+','+y2;mx=x;my=(y1+y2)/2;}
+else{var x1=A.right-br.left,y1=A.top+A.height/2-br.top,x2=B.left-br.left,y2=B.top+B.height/2-br.top,c=Math.max(24,(x2-x1)*0.5);
+d='M'+x1+','+y1+' C'+(x1+c)+','+y1+' '+(x2-c)+','+y2+' '+x2+','+y2;mx=(x1+x2)/2;my=(y1+y2)/2;}
+o+='<path d="'+d+'" fill="none" stroke="#4a5568" stroke-width="1.7"'+dash+' marker-end="url(#a)" opacity=".8"/>';
+if(false)o+='<text x="'+mx+'" y="'+my+'" font-size="12" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="4" fill="#1a365d" font-weight="700">'+e[3]+'</text>';});
+svg.setAttribute('viewBox','0 0 '+br.width+' '+br.height);svg.innerHTML=o;}
+window.addEventListener('load',function(){draw();document.title=document.title;document.body.setAttribute('data-ready','1');});
+</script></body></html>

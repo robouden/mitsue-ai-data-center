@@ -1,153 +1,55 @@
-<!-- File: mitsue_forest_supply_chain_diagram_a3_jp.html | Version: v1.3 | Last modified: 2026-10-24 -->
+<!-- File: mitsue_forest_supply_chain_diagram_a3_jp.html | Version: v1.5 | Last modified: 2026-12-04 -->
 <!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
-<title>御杖村の森林・木材の流れ ― 現在わかっていること</title>
-<script src="../../../tools/mermaid.min.js"></script>
+<html lang="jp"><head><meta charset="UTF-8"><title>御杖村の森林・木材の流れ ― 現在わかっていること</title>
 <style>
-  * { box-sizing: border-box; }
-  @page { size: 420mm 297mm; margin: 0; }
-  html, body { width: 420mm; margin: 0; padding: 0; }
-  body { font-family: 'Noto Sans CJK JP','Hiragino Sans','Helvetica Neue',Arial,sans-serif; color:#1a202c; background:#fff; }
-  .page { width:420mm; height:297mm; padding:9mm 12mm 9mm; display:flex; flex-direction:column; }
-  .header { border-bottom:2px solid #1a365d; padding-bottom:3mm; display:flex; justify-content:space-between; align-items:flex-end; }
-  h1 { font-size:26px; color:#1a365d; margin:0; }
-  .sub { color:#4a5568; font-size:13px; margin-top:1.5mm; }
-  .meta { font-size:11px; color:#a0aec0; text-align:right; }
-  .legend { display:flex; gap:9mm; font-size:12px; color:#4a5568; margin:3mm 0 1mm; }
-  .lg::before { content:''; display:inline-block; width:14px; height:10px; margin-right:5px; vertical-align:middle; border-radius:2px; }
-  .l0::before { background:#2f6f4f; }
-  .l1::before { background:#4a4a4a; border:1.5px dashed #999; }
-  .l2::before { background:#3a4f7a; border:1.5px dashed #22315c; }
-  .l3::before { background:repeating-linear-gradient(90deg,#4a5568 0 4px,transparent 4px 7px); height:2px; }
-  .diagram { flex:1; min-height:0; min-width:0; text-align:center; overflow:hidden; border:1px solid #e2e8f0; border-radius:5px; margin:2mm 0; }
-  .main { flex:1; min-height:0; display:flex; gap:5mm; margin:2mm 0; }
-  .main .diagram { margin:0; }
-  .qbox { flex:0 0 88mm; border:1px solid #e2e8f0; border-radius:5px; padding:4mm 5mm; background:#f7fafc; overflow:hidden; }
-  .qbox h2 { font-size:15px; color:#1a365d; margin:0 0 1.5mm; }
-  .qbox ol { margin:0; padding-left:0; list-style:none; font-size:12.5px; line-height:1.45; counter-reset:q; }
-  .qbox li { break-inside:avoid; margin-bottom:3mm; counter-increment:q; }
-  .qbox li::before { content:counter(q) '. '; font-weight:700; color:#1a365d; }
-  .foot { font-size:10px; color:#718096; margin-top:3mm; }
-</style>
-</head>
-<body>
-<div class="page">
-  <div class="header"><div><h1>御杖村の森林・木材の流れ ― 現在わかっていること</h1><div class="sub">森林所有者から買い手、将来のCHP・AIデータセンターまで。緑＝確認済み、灰色の点線＝不明・未確認、青の点線＝将来。</div></div><div class="meta">Version: v1.3 | Last modified: 2026-10-24</div></div>
-  <div class="legend"><span class="lg l0">実線の箱＝確認済み</span><span class="lg l1">灰色の点線＝不明・未確認</span><span class="lg l2">青の点線＝将来（未建設）</span><span class="lg l3">点線の矢印＝未確認または提案</span></div>
-  <div class="main"><div class="diagram"><pre class="mermaid">
-flowchart TD
-    own1["民間の森林所有者<br/>約7,051haの90%超"]
-    own2["共有地（財産区・入会）？<br/>御杖村での記録なし<br/>天川村の洞川財産区のみ確認"]
-    own3["村有林？<br/>2026-08-05に観光協会へ質問<br/>回答はまだ"]
-
-    forest["御杖村の森林 約7,051ha<br/>杉・ヒノキの戦後人工林"]
-
-    own1 --> forest
-    own2 -.-> forest
-    own3 -.-> forest
-
-    vh["役場 産業建設課<br/>伐採届は届出のみ（許可ではない）<br/>村費の間伐・村有林の事業者を選定<br/>（方法は2026-10-09に質問）"]
-    forest --> vh
-
-    coopcrew["森林組合の現場班<br/>2名、平均年齢約33歳"]
-    yamaguchi["個人の林業者<br/>活動を確認済み・自伐型林業<br/>地域おこし協力隊（林業部門）<br/>随時・所有者からの依頼<br/>木材は美杉市場へ<br/>燃料供給者にはならない意向"]
-    tokuda["徳田林産<br/>本社 神末・社員7名＋臨時15名<br/>山林と立木を購入し<br/>市場・製材所へ直送（桜井等）<br/>三重事務所2018年・村との関係は確認できず<br/>2026-10-24面会・役割未定"]
-    yamauchi["民間の山林所有者（山内氏・SANSEI）<br/>15haの山林・桐の植栽希望<br/>試作の早期立上げに有望だが<br/>後期段階には不足・未定"]
-    iino["飯野美創（飯野瑛司）<br/>伐採・運搬業者、土屋原<br/>2026-10に面会・木村氏・山口氏と<br/>つながりがあるとされる（未確認）"]
-    otherindep["その他の個人林業者<br/>10以上（本人の推測・未確認）"]
-    miesup["三重側（美杉）の事業者？<br/>未確認"]
-    corps["地域おこし協力隊 自伐型林業<br/>任期最長3年<br/>過去2年は採用ゼロ"]
-    loan["村の林業用重機貸与<br/>バックホウ＋ダンプ<br/>任期後最長5年・1日1,000円"]
-
-    forest --> coopcrew
-    forest --> yamaguchi
-    forest -.-> tokuda
-    forest -.-> yamauchi
-    forest -.-> iino
-    forest -.-> otherindep
-    forest -.-> corps
-    corps -.-> loan
-    loan -.-> yamaguchi
-    vh -->|"村費の間伐"| coopcrew
-    vh -.-> tokuda
-
-    leftover["林内に残置<br/>間伐は年約66haだが<br/>搬出は年約120〜300m3のみ"]
-    coopcrew -->|間伐| leftover
-
-    mill["牛峠工場<br/>組合のチップ・乾燥加工センター"]
-    coopcrew -->|"年約120〜300m3"| mill
-    yamauchi -.->|"試作用の木材の可能性・未定"| mill
-
-    gate["提案：オープンゲート燃料土場<br/>どの事業者もC・D材を規格どおり<br/>公表の受入価格で搬入<br/>組合＝加工・買取"]
-    otherindep -.-> gate
-    iino -.-> gate
-    tokuda -.-> gate
-    miesup -.-> gate
-    gate -.-> mill
-
-    machine["提案：共有ハーベスタ<br/>コマツ901XCまたは931XC試験導入<br/>所有者は未定（村・NGO・組合）<br/>全事業者に同条件"]
-    machine -.-> coopcrew
-    machine -.-> otherindep
-    machine -.-> iino
-    vh -.-> machine
-
-    misugi["美杉の原木市場（西垣林業）<br/>本人の丸太の販売先"]
-    yamaguchi --> misugi
-    tokuda -.-> sakurai["桜井の木材市場<br/>大手製材所"]
-    yamamoto["山本製材所（神末）<br/>稼働状況・量は不明"]
-    forest -.-> yamamoto
-
-    niwa["丹羽製材<br/>既存のパルプ用チップ購入先<br/>CHP燃料としては仕様が不適合"]
-    coopcrew -.-> niwa
-
-    mill --> gA["A材 製材用 約22%"]
-    mill --> gB["B材 合板用 約54%<br/>行き先未定"]
-    mill --> gCD["C・D材 チップ・燃料用 約24%"]
-
-    sawmkt["製材の市場<br/>買い手は不明"]
-    plymkt["合板・パルプの買い手<br/>不明"]
-    onsen["姫石の湯（温泉）<br/>すでに組合から木材を受け入れ<br/>（等級・量は未確認）"]
-    othersup["温泉へのその他の木材供給元？<br/>ある地元の見方：組合だけでは足りない<br/>（未確認）"]
-    chp["将来のCHP燃料<br/>プラントは未建設"]
-    dc["AIデータセンター（併設）<br/>CHPの電力を24時間使用<br/>需要側接続・試験規模約18kW<br/>＝CHP出力の約2%のみ"]
-    grid["系統への売電（FIP）<br/>関西送配電・市場価格＋プレミアム<br/>系統事前相談が必要"]
-    dry["CHPの熱でチップを乾燥<br/>牛峠工場で燃料ループに戻す"]
-    compute["計算資源の収入<br/>作業班・機械の費用に充当"]
-
-    gA -.-> sawmkt
-    gB -.-> plymkt
-    gB -.-> chp
-    gCD -.-> chp
-    gA -.->|"木材（等級はロブの観察）"| onsen
-    gB -.->|"木材（等級はロブの観察）"| onsen
-    othersup -.-> onsen
-    chp -.->|熱| dry
-    chp -.->|"電力（優先）"| dc
-    chp -.->|"電力（残り）"| grid
-    dc -.-> compute
-
-    classDef known fill:#2f6f4f,stroke:#1a4530,stroke-width:1.4px,color:#ffffff
-    classDef unknown fill:#4a4a4a,stroke:#999999,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
-    classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
-
-    class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi known
-    class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi unknown
-    class chp,dc,grid,dry,compute,gate,machine future
-</pre></div>
-  <div class="qbox"><h2>未確認事項</h2><ol><li><b>村有林はあるか？</b> 2026-08-05に質問、回答なし。</li><li><b>共有地（財産区・入会）は？</b> 御杖村の記録なし。確認できたのは天川村のみ。</li><li><b>木材の行き先：</b>個人林業者は美杉市場へ、徳田林産は製材所・桜井市場へ（同社サイト）。組合の流れは未確認。</li><li><b>他に誰が活動しているか？</b> 個人林業者10以上（本人の推測）、山本製材所（神末）の状況は不明、三重側の事業者は未確認。</li><li><b>徳田林産は村内で伐採しているか、</b>主に三重・桜井か？ 大場様へ2026-10-09に質問（返信待ち）。</li><li><b>村費の間伐・村有林の事業者はどう選ばれるか？</b> 2026-10-09に質問。</li><li><b>所有者：</b>会や意向調査の結果は？ 組合員数・面積は？ 2026-10-09に質問。</li><li><b>組合の経営状況：</b>資料は未確認。「経営難」は仮説にすぎない。</li><li><b>温泉の木材：</b>等級・量、組合以外の供給元は？</li><li><b>B材の行き先</b>（合板か、CHP燃料か）で実際のCHP燃料量が変わる。</li><li><b>組合と検討する提案：</b>オープンゲート土場、共有ハーベスタ、その所有者。</li></ol></div></div>
-  <div class="foot">等級の割合（A22%／B54%／C・D24%）は御杖村ではなくカラマツの調査に基づく。この図に含まない項目：伐採届、森林経営計画、補助金、森林環境譲与税。牛峠工場から温泉へ熱は送れない。社内作業用ドラフト。</div>
+*{box-sizing:border-box}@page{size:420mm 297mm;margin:0}
+html,body{width:420mm;margin:0;padding:0}
+body{font-family:'Noto Sans CJK JP','Hiragino Sans','Helvetica Neue',Arial,sans-serif;color:#1a202c;background:#fff}
+.page{width:420mm;height:297mm;padding:8mm 10mm 7mm;display:flex;flex-direction:column}
+.header{border-bottom:2px solid #1a365d;padding-bottom:2.5mm;display:flex;justify-content:space-between;align-items:flex-end}
+h1{font-size:28px;color:#1a365d;margin:0}.sub{color:#4a5568;font-size:14px;margin-top:1mm}.meta{font-size:11px;color:#a0aec0}
+.legend{display:flex;gap:9mm;font-size:13px;color:#4a5568;margin:2.5mm 0 2mm}
+.lg::before{content:'';display:inline-block;width:16px;height:11px;margin-right:6px;vertical-align:middle;border-radius:2px}
+.l0::before{background:#2f6f4f}.l1::before{background:#4a4a4a;border:1.5px dashed #999}.l2::before{background:#3a4f7a;border:1.5px dashed #22315c}
+.l3::before{background:repeating-linear-gradient(90deg,#4a5568 0 4px,transparent 4px 7px);height:2px}
+#board{position:relative;flex:1;min-height:0;display:flex;gap:62px;padding:0 2px}
+.cs{padding:0 10px;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;gap:11px}.col{flex:1;display:flex;flex-direction:column;gap:6px;min-width:0;position:relative;z-index:2}
+.ch{font-size:12.5px;font-weight:700;color:#1a365d;text-align:center;border-bottom:2px solid #cbd5e0;padding:2px 0 3px;letter-spacing:.02em}
+.card{flex:none;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:6px;padding:4px 7px;font-size:12px;line-height:1.28;color:#fff;border:2px solid}
+.card.k{background:#2f6f4f;border-color:#1a4530}.card.u{background:#4a4a4a;border-color:#999;border-style:dashed}.card.f{background:#3a4f7a;border-color:#22315c;border-style:dashed}
+#svg{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.qbox{margin-top:3mm;border-top:2px solid #1a365d;padding-top:2mm}
+.qbox h2{font-size:15px;color:#1a365d;margin:0 0 1.5mm}
+.qbox ol{margin:0;padding:0;list-style:none;font-size:12.5px;line-height:1.38;column-count:3;column-gap:9mm;counter-reset:q}
+.qbox li{break-inside:avoid;margin-bottom:1.6mm;counter-increment:q}.qbox li::before{content:counter(q) '. ';font-weight:700;color:#1a365d}
+.foot{font-size:10.5px;color:#718096;margin-top:2mm}
+</style></head><body><div class="page">
+<div class="header"><div><h1>御杖村の森林・木材の流れ ― 現在わかっていること</h1><div class="sub">森林所有者から買い手、将来のCHP・AIデータセンターまで。緑＝確認済み、灰色の点線＝不明・未確認、青の点線＝将来。</div></div><div class="meta">Version: v1.5 | Last modified: 2026-12-04</div></div><div class="legend"><span class="lg l0">実線の箱＝確認済み</span><span class="lg l1">灰色の点線＝不明・未確認</span><span class="lg l2">青の点線＝将来（未建設）</span><span class="lg l3">点線の矢印＝未確認または提案</span></div>
+<div id="board"><svg id="svg"></svg><div class="col" style="flex:0.95"><div class="ch">1. 所有者</div><div class="cs"><div class="card k" id="own1">民間の森林所有者<br/>90%超（約7,051ha）</div><div class="card u" id="own2">共有地（財産区・入会）？<br/>記録なし</div><div class="card u" id="own3">村有林？<br/>回答なし</div><div class="card u" id="yamauchi">山内氏（SANSEI）<br/>15ha・桐の植栽希望</div></div></div><div class="col" style="flex:1.0"><div class="ch">2. 森林と制度</div><div class="cs"><div class="card k" id="forest">御杖村の森林 約7,051ha<br/>杉・ヒノキ人工林</div><div class="card u" id="vh">役場 産業建設課<br/>伐採届・村費間伐</div></div></div><div class="col" style="flex:1.2"><div class="ch">3. 林業の担い手</div><div class="cs"><div class="card k" id="coopcrew">森林組合の現場班<br/>2名・平均約33歳</div><div class="card k" id="yamaguchi">山口氏（自伐型）<br/>随時のみ・燃料供給せず</div><div class="card k" id="tokuda">徳田林産<br/>社員7名＋臨時15名<br/>直送・役割未定</div><div class="card u" id="iino">飯野美創（飯野瑛司）<br/>土屋原（未確認）</div><div class="card u" id="otherindep">他の個人林業者10以上<br/>（未確認）</div><div class="card u" id="corps">協力隊 自伐型林業<br/>採用ゼロ・重機貸与</div><div class="card f" id="machine">提案：共有ハーベスタ<br/>所有者は未定</div></div></div><div class="col" style="flex:1.0"><div class="ch">4. 加工と市場</div><div class="cs"><div class="card k" id="mill">牛峠工場<br/>組合のチップ・乾燥</div><div class="card k" id="leftover">林内に残置<br/>搬出は年120〜300m3</div><div class="card k" id="misugi">美杉の原木市場<br/>（西垣林業）</div><div class="card u" id="sakurai">桜井の市場・製材所</div><div class="card u" id="yamamoto">山本製材所<br/>稼働状況不明</div><div class="card u" id="niwa">丹羽製材<br/>CHP燃料には不適合</div><div class="card f" id="gate">提案：オープンゲート<br/>燃料土場・C/D材受入</div></div></div><div class="col" style="flex:0.8"><div class="ch">5. 等級</div><div class="cs"><div class="card k" id="gA">A材 製材用 約22%</div><div class="card k" id="gB">B材 合板用 約54%<br/>行き先未定</div><div class="card k" id="gCD">C/D材 燃料用 約24%</div></div></div><div class="col" style="flex:1.25"><div class="ch">6. 買い手と燃料の調整ルート</div><div class="cs"><div class="card u" id="sawmkt">製材・合板・パルプ<br/>買い手：不明</div><div class="card u" id="onsen">姫石の湯（温泉）<br/>組合の木材を受入</div><div class="card u" id="othersup">温泉への他の供給元？</div><div class="card u" id="sojitz">双日建材 Sojitz BM<br/>有田川の燃料を一本化</div><div class="card u" id="narafee">奈良の組合ルート？<br/>手数料？（未確認）</div><div class="card u" id="yoshino">吉野発電所 6.5MW<br/>遠い</div></div></div><div class="col" style="flex:0.9"><div class="ch">7. CHPと計算資源（将来）</div><div class="cs"><div class="card f" id="chp">将来のCHP<br/>未建設</div><div class="card f" id="dc">AIデータセンター<br/>試験約18kW（CHPの約2%）</div><div class="card f" id="grid">系統へ売電（FIP）</div><div class="card f" id="dry">CHPの熱でチップ乾燥</div><div class="card f" id="compute">計算資源の収入</div></div></div></div>
+<div class="qbox"><h2>未確認事項</h2><ol><li><b>村有林はあるか？</b> 2026-08-05に質問、回答なし。</li><li><b>共有地（財産区・入会）は？</b> 御杖村の記録なし。確認できたのは天川村のみ。</li><li><b>木材の行き先：</b>個人林業者は美杉市場へ、徳田林産は製材所・桜井市場へ（同社サイト）。組合の流れは未確認。</li><li><b>他に誰が活動しているか？</b> 個人林業者10以上（本人の推測）、山本製材所（神末）の状況は不明、三重側の事業者は未確認。</li><li><b>徳田林産は村内で伐採しているか、</b>主に三重・桜井か？ 大場様へ2026-10-09に質問（返信待ち）。</li><li><b>村費の間伐・村有林の事業者はどう選ばれるか？</b> 2026-10-09に質問。</li><li><b>所有者：</b>会や意向調査の結果は？ 組合員数・面積は？ 2026-10-09に質問。</li><li><b>組合の経営状況：</b>資料は未確認。「経営難」は仮説にすぎない。</li><li><b>温泉の木材：</b>等級・量、組合以外の供給元は？</li><li><b>B材の行き先</b>（合板か、CHP燃料か）で実際のCHP燃料量が変わる。</li><li><b>奈良の組合は吉野発電所(6.5MW)の共同パートナー?</b> 御杖村から遠い。組合ルートは、双日建材（社長 坂下 勲）がシン・エナジー有田川発電所に行うような集荷調整手数料を取るか。Robの勘のみ。角間氏経由で手数料と条件を確認、または自前の土場か。</li><li><b>組合と検討する提案：</b>オープンゲート土場、共有ハーベスタ、その所有者。</li></ol></div>
+<div class="foot">等級の割合（A22%／B54%／C・D24%）は御杖村ではなくカラマツの調査に基づく。この図に含まない項目：伐採届、森林経営計画、補助金、森林環境譲与税。牛峠工場から温泉へ熱は送れない。社内作業用ドラフト。</div>
 </div>
 <script>
-  mermaid.initialize({ startOnLoad:false, theme:'default', themeVariables:{ fontFamily:"'Noto Sans CJK JP','Hiragino Sans',Arial,sans-serif" }, flowchart:{ curve:'basis', nodeSpacing:10, rankSpacing:30 } });
-  mermaid.init(undefined, document.querySelectorAll('pre.mermaid'));
-  (function () {
-    var c=document.querySelector('.diagram'), svg=c.querySelector('svg'); if(!svg) return;
-    var vb=(svg.getAttribute('viewBox')||'').split(/\s+/).map(Number); if(vb.length<4) return;
-    var s=Math.min(c.clientWidth/vb[2], c.clientHeight/vb[3]);
-    svg.style.width=(vb[2]*s)+'px'; svg.style.height=(vb[3]*s)+'px'; svg.style.maxWidth='none'; svg.style.display='block'; svg.style.margin='0 auto';
-  })();
-</script>
-</body>
-</html>
+var EDGES=[["own1", "-->", "forest", ""], ["own2", "-.->", "forest", ""], ["own3", "-.->", "forest", ""], ["yamauchi", "-.->", "forest", ""], ["forest", "-->", "vh", ""], ["vh", "-->", "coopcrew", "村費の間伐"], ["vh", "-.->", "tokuda", ""], ["vh", "-.->", "machine", ""], ["forest", "-->", "coopcrew", ""], ["forest", "-->", "yamaguchi", ""], ["forest", "-.->", "tokuda", ""], ["forest", "-.->", "iino", ""], ["forest", "-.->", "otherindep", ""], ["forest", "-.->", "corps", ""], ["corps", "-.->", "yamaguchi", ""], ["machine", "-.->", "coopcrew", ""], ["coopcrew", "-->", "mill", "年120〜300m3"], ["coopcrew", "-->", "leftover", ""], ["coopcrew", "-.->", "niwa", ""], ["yamaguchi", "-->", "misugi", ""], ["tokuda", "-.->", "sakurai", ""], ["forest", "-.->", "yamamoto", ""], ["otherindep", "-.->", "gate", ""], ["iino", "-.->", "gate", ""], ["tokuda", "-.->", "gate", ""], ["gate", "-.->", "mill", ""], ["mill", "-->", "gA", ""], ["mill", "-->", "gB", ""], ["mill", "-->", "gCD", ""], ["gA", "-.->", "sawmkt", ""], ["gB", "-.->", "sawmkt", ""], ["gA", "-.->", "onsen", ""], ["gB", "-.->", "onsen", ""], ["othersup", "-.->", "onsen", ""], ["coopcrew", "-.->", "narafee", ""], ["sojitz", "-.->", "narafee", "同じ方式？"], ["gCD", "-.->", "narafee", ""], ["narafee", "-.->", "yoshino", "長距離輸送"], ["gCD", "-.->", "chp", ""], ["gB", "-.->", "chp", ""], ["chp", "-.->", "dc", "優先"], ["chp", "-.->", "grid", "残り"], ["chp", "-.->", "dry", "熱"], ["dc", "-.->", "compute", ""]];
+function draw(){var b=document.getElementById('board'),br=b.getBoundingClientRect(),svg=document.getElementById('svg'),o='';
+var cols=[].slice.call(document.querySelectorAll('.col')),cr=cols.map(function(c){var r=c.getBoundingClientRect();return{l:r.left-br.left,r:r.right-br.left}});
+var P=6,info={};cols.forEach(function(c,ci){[].forEach.call(c.querySelectorAll('.card'),function(el,k){var r=el.getBoundingClientRect();info[el.id]={c:ci,k:k,l:r.left-br.left,r:r.right-br.left,t:r.top-br.top,b:r.bottom-br.top,y:(r.top+r.bottom)/2-br.top}})});
+var cards=Object.keys(info).map(function(k){return info[k]});
+var E=EDGES.map(function(e){var A=info[e[0]],B=info[e[2]];return{A:A,B:B,dash:e[1]=='-.->',same:A.c==B.c,mode:null}});
+// lane allocation per gutter (gutter g lies right of column g)
+var lanes={};function lane(g,key){(lanes[g]=lanes[g]||[]).push(key)}
+E.forEach(function(e,i){if(e.same){if(Math.abs(e.A.k-e.B.k)==1){e.mode='adj';return}var last=e.A.c==cols.length-1;e.g=last?e.A.c-1:e.A.c;e.side=last?'l':'r';lane(e.g,i)}else{e.g1=e.A.c;e.g2=e.B.c-1;lane(e.g1,i);if(e.g2!=e.g1)lane(e.g2,i)}});
+Object.keys(lanes).forEach(function(g){var L=lanes[g];L.sort(function(a,b){return E[a].B.y-E[b].B.y});g=+g;var gl=cr[g].r,gw=cr[g+1].l-gl;L.forEach(function(i,n){var x=gl+gw*(n+1)/(L.length+1);var e=E[i];if(e.same)e.x=x;else{if(e.g1==g)e.x1=x;if(e.g2==g)e.x2=x}})});
+var used=[];
+function chan(e){var mid=e.B.y,lo=e.A.c+1,hi=e.B.c-1,bl=[];cards.forEach(function(c){if(c.c>=lo&&c.c<=hi)bl.push([c.t-P,c.b+P])});
+var best=null,bd=1e9;for(var y=20;y<br.height-5;y+=2){var ok=true;for(var q=0;q<bl.length;q++)if(y>bl[q][0]&&y<bl[q][1]){ok=false;break}if(!ok)continue;for(q=0;q<used.length;q++)if(Math.abs(used[q]-y)<7){ok=false;break}if(!ok)continue;var d=Math.abs(y-mid);if(d<bd){bd=d;best=y}}used.push(best);return best}
+var defs='';E.forEach(function(e,n){var A=e.A,B=e.B,d;
+if(e.mode=='adj'){var x=(A.l+A.r)/2,dn=B.k>A.k,y1=dn?A.b:A.t,y2=dn?B.t:B.b;d='M'+x+','+y1+' L'+x+','+y2}
+else if(e.same){var xs=e.side=='r'?A.r:A.l,xe=e.side=='r'?B.r:B.l;d='M'+xs+','+A.y+' H'+e.x+' V'+B.y+' H'+xe}
+else if(e.B.c==e.A.c+1){d='M'+A.r+','+A.y+' H'+e.x1+' V'+B.y+' H'+B.l}
+else{var yc=chan(e);d='M'+A.r+','+A.y+' H'+e.x1+' V'+yc+' H'+e.x2+' V'+B.y+' H'+B.l}
+var col='hsl('+Math.round((n*137.508)%360)+','+(70+(n%3)*10)+'%,'+(34+(n%2)*8)+'%)';defs+='<marker id="m'+n+'" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="'+col+'"/></marker>';
+o+='<path d="'+d+'" fill="none" stroke="'+col+'" stroke-width="2.2" stroke-linejoin="round"'+(e.dash?' stroke-dasharray="6 4"':'')+' marker-end="url(#m'+n+')"/>'});
+svg.setAttribute('viewBox','0 0 '+br.width+' '+br.height);svg.innerHTML='<defs>'+defs+'</defs>'+o;}
+window.addEventListener('load',function(){draw();document.title=document.title;document.body.setAttribute('data-ready','1');});
+</script></body></html>

@@ -1,4 +1,4 @@
-<!-- Version: v1.10 | Last modified: 2026-10-24 -->
+<!-- Version: v1.11 | Last modified: 2026-12-04 -->
 
 # Mitsue Forest Supply Chain — What We Currently Have
 
@@ -88,6 +88,14 @@ flowchart TD
     dry["CHP heat dries chips<br/>at 牛峠工場, feeds fuel loop"]
     compute["Compute revenue<br/>funds crew and equipment"]
 
+    yoshino["吉野発電所 Yoshino 6.5 MW (大淀町)<br/>クリーンエナジー奈良: Nara forest coops + I・T・O;<br/>~51,000 odt/yr; far from Mitsue;<br/>split of ownership not public"]
+    narafee["Nara coop channel as organiser ?<br/>HYPOTHESIS (Rob's gut feeling): charges a<br/>handling fee, like Sojitz Building Materials<br/>does for the SymEnergy plant - fee unverified"]
+    sojitz["双日建材 Sojitz Building Materials<br/>president 坂下 勲; single fuel contract with<br/>SymEnergy Aritagawa plant, arranges coops<br/>and other suppliers (per Kadoma 11/25, 11/27)"]
+    sojitz -.->|"organiser role, same model?"| narafee
+    coopcrew -.-> narafee
+    narafee -.->|"C/D wood, long haul"| yoshino
+    yoshino -.->|"competes for same C/D wood"| gCD
+
     gA -.-> sawmkt
     gB -.-> plymkt
     gB -.-> chp
@@ -105,7 +113,7 @@ flowchart TD
     classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
 
     class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi known
-    class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi unknown
+    class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi,yoshino,narafee,sojitz unknown
     class chp,dc,grid,dry,compute,gate,machine future
 ```
 
@@ -121,7 +129,8 @@ flowchart TD
 8. **Coop finances:** no document seen; "coop in trouble" is a hypothesis only.
 9. **Onsen wood:** which grades and volumes, and from whom besides the coop?
 10. **B-grade destination** (plywood buyer or CHP fuel) sets real CHP fuel volume.
-11. **Proposals to test with the coop:** open-gate yard, shared harvester and who owns it.
+11. **Nara coop as co-partner of Yoshino (6.5 MW)?** Coops co-founded the plant but it is far from Mitsue. Does the Nara coop channel charge an organising fee (cf. 双日建材 Sojitz Building Materials, sole fuel-contract organiser for the SymEnergy Aritagawa plant; president 坂下 勲 researched 2026-11-25, no personal or fee info found; intro via Kadoma drafted in Gmail, unsent)? Gut feeling only; ask fee level, who organises, and Sojitz BM's terms (ask Sakashita-san via Kadoma-san). Also decide whether to join that channel or run our own gate yard.
+12. **Proposals to test with the coop:** open-gate yard, shared harvester and who owns it.
 
 ## Not shown here (separate, sourced elsewhere)
 

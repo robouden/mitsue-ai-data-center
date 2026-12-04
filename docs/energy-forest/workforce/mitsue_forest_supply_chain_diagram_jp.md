@@ -1,4 +1,4 @@
-<!-- Version: v1.8 | Last modified: 2026-10-24 -->
+<!-- Version: v1.9 | Last modified: 2026-12-04 -->
 
 # 御杖村の森林・木材の流れ ― 現在わかっていること
 
@@ -85,6 +85,14 @@ flowchart TD
     dry["CHPの熱でチップを乾燥<br/>牛峠工場で燃料ループに戻す"]
     compute["計算資源の収入<br/>作業班・機械の費用に充当"]
 
+    yoshino["吉野発電所 6.5MW(大淀町)<br/>クリーンエナジー奈良:奈良の森林組合+I・T・O;<br/>年約5.1万絶乾t;御杖村から遠い;<br/>出資比率は非公開"]
+    narafee["奈良の組合ルートが集荷調整役? ?<br/>仮説(Robの勘):取扱手数料を取る<br/>双日建材がシン・エナジーに対して<br/>行う方式と同様 - 手数料は未確認"]
+    sojitz["双日建材 Sojitz Building Materials<br/>社長 坂下 勲;シン・エナジー有田川発電所の<br/>燃料契約を一本化、組合や他の供給者を手配<br/>(角間氏 11/25, 11/27)"]
+    sojitz -.->|"調整役、同じ方式?"| narafee
+    coopcrew -.-> narafee
+    narafee -.->|"C/D材、長距離輸送"| yoshino
+    yoshino -.->|"同じC/D材を奪い合う"| gCD
+
     gA -.-> sawmkt
     gB -.-> plymkt
     gB -.-> chp
@@ -102,7 +110,7 @@ flowchart TD
     classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
 
     class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi known
-    class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi unknown
+    class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi,yoshino,narafee,sojitz unknown
     class chp,dc,grid,dry,compute,gate,machine future
 ```
 
@@ -118,7 +126,8 @@ flowchart TD
 8. **組合の経営状況：**資料は未確認。「経営難」は仮説にすぎない。
 9. **温泉の木材：**等級・量、組合以外の供給元は？
 10. **B材の行き先**（合板か、CHP燃料か）で実際のCHP燃料量が変わる。
-11. **組合と検討する提案：**オープンゲート土場、共有ハーベスタ、その所有者。
+11. **奈良の組合は吉野発電所(6.5MW)の共同パートナー?** 組合が設立に関与したが御杖村から遠い。組合ルートは集荷調整手数料を取るか(双日建材がシン・エナジー有田川発電所の唯一の燃料契約窓口、社長 坂下 勲)。Robの勘のみ。手数料水準と双日建材の条件を確認(角間氏経由)。自前のオープンゲート土場とするか検討。
+12. **組合と検討する提案：**オープンゲート土場、共有ハーベスタ、その所有者。
 
 ## この図に含めていないもの（別資料に記載）
 
