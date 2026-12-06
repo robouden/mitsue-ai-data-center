@@ -1,3 +1,5 @@
+`Mitsue_NAIST_Seminar_v0.12.pptx` / `.pdf` = v0.11 + closing slide: OMU logo replaced by Osaka University logo (Tanaka and Dome are Osaka University), Inochi Forum logo added. Build: `python3 src/edit_v012.py` (from v0.11). Logos from Wikimedia Commons / inochi-forum.org.
+
 <p align="right">Version: v0.10 | Last modified: 2026-12-03</p>
 
 # NAIST seminar, 13 Jan 2027: slide deck
