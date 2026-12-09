@@ -1,5 +1,5 @@
 with in th block more ditribtaed vertically?
-<!-- Version: v1.11 | Last modified: 2026-12-04 -->
+<!-- Version: v1.12 | Last modified: 2026-12-09 -->
 
 # Mitsue Forest Supply Chain — What We Currently Have
 
@@ -68,6 +68,8 @@ flowchart TD
 
     misugi["Misugi log market 西垣林業<br/>buys his logs"]
     yamaguchi --> misugi
+    udacoop["宇陀市森林組合 Uda coop (辻本 Tsujimoto)<br/>seen buying logs at Misugi market<br/>2026-12-08 (Rob saw);<br/>own sawmill + 熱圧密 plant;<br/>volume and grades unknown"]
+    misugi -->|"auction purchase"| udacoop
     tokuda -.-> sakurai["Sakurai timber market<br/>and large sawmills"]
     yamamoto["山本製材所 sawmill, 神末<br/>status and volume unknown"]
     forest -.-> yamamoto
@@ -113,7 +115,7 @@ flowchart TD
     classDef unknown fill:#4a4a4a,stroke:#999999,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
     classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
 
-    class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi known
+    class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi,udacoop known
     class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi,yoshino,narafee,sojitz unknown
     class chp,dc,grid,dry,compute,gate,machine future
 ```
@@ -122,7 +124,7 @@ flowchart TD
 
 1. **Village-owned forest (村有林)?** Asked 2026-08-05, no answer.
 2. **Common-use land (財産区・入会)?** No Mitsue record; only Tenkawa confirmed.
-3. **Where does wood go?** Yamaguchi to Misugi market; Tokuda to mills and Sakurai market (its own site); coop flows unverified.
+3. **Where does wood go?** Yamaguchi to Misugi market, where Tsujimoto (Uda coop) was seen buying logs 2026-12-08; Tokuda to mills and Sakurai market (its own site); coop flows unverified.
 4. **Who else is active?** 10+ independents (his estimate); 山本製材所 (神末) status unknown; Mie-side operators unverified.
 5. **Does Tokuda cut inside Mitsue,** or mostly Mie and Sakurai? Asked Ohba-san 2026-10-09 (awaiting reply).
 6. **How are operators chosen** for village-funded thinning and 村有林? Asked 2026-10-09.

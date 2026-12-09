@@ -1,4 +1,4 @@
-<!-- Version: v1.9 | Last modified: 2026-12-04 -->
+<!-- Version: v1.10 | Last modified: 2026-12-09 -->
 
 # 御杖村の森林・木材の流れ ― 現在わかっていること
 
@@ -64,6 +64,8 @@ flowchart TD
 
     misugi["美杉の原木市場（西垣林業）<br/>本人の丸太の販売先"]
     yamaguchi --> misugi
+    udacoop["宇陀市森林組合（辻本氏）<br/>2026-12-08 美杉市場で<br/>丸太を購入する姿を確認（Rob目撃）<br/>自社製材＋熱圧密工場<br/>量・等級は不明"]
+    misugi -->|"競りで購入"| udacoop
     tokuda -.-> sakurai["桜井の木材市場<br/>大手製材所"]
     yamamoto["山本製材所（神末）<br/>稼働状況・量は不明"]
     forest -.-> yamamoto
@@ -109,7 +111,7 @@ flowchart TD
     classDef unknown fill:#4a4a4a,stroke:#999999,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
     classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
 
-    class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi known
+    class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi,udacoop known
     class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi,yoshino,narafee,sojitz unknown
     class chp,dc,grid,dry,compute,gate,machine future
 ```
@@ -118,7 +120,7 @@ flowchart TD
 
 1. **村有林はあるか？** 2026-08-05に質問、回答なし。
 2. **共有地（財産区・入会）は？** 御杖村の記録なし。確認できたのは天川村のみ。
-3. **木材の行き先：**個人林業者は美杉市場へ、徳田林産は製材所・桜井市場へ（同社サイト）。組合の流れは未確認。
+3. **木材の行き先：**個人林業者は美杉市場へ（2026-12-08、宇陀市森林組合の辻本氏が同市場で丸太を購入していたのを確認）、徳田林産は製材所・桜井市場へ（同社サイト）。組合の流れは未確認。
 4. **他に誰が活動しているか？** 個人林業者10以上（本人の推測）、山本製材所（神末）の状況は不明、三重側の事業者は未確認。
 5. **徳田林産は村内で伐採しているか、**主に三重・桜井か？ 大場様へ2026-10-09に質問（返信待ち）。
 6. **村費の間伐・村有林の事業者はどう選ばれるか？** 2026-10-09に質問。
