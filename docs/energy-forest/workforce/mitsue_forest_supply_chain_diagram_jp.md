@@ -1,4 +1,4 @@
-<!-- Version: v1.11 | Last modified: 2026-12-09 -->
+<!-- Version: v1.12 | Last modified: 2026-12-09 -->
 
 # 御杖村の森林・木材の流れ ― 現在わかっていること
 
@@ -71,6 +71,8 @@ flowchart TD
     marutapia["マルタピア（伊賀市・西垣林業三重事業所）<br/>原木市場＋チップ関連会社、2021年〜<br/>チップの販売先・量・価格は不明<br/>御杖から約40〜60km（概算）"]
     misugi -.->|"同一所有者"| marutapia
     marutapia -.->|"同じC/D材を取り合う？"| gCD
+    summit["サミット半田パワー 75MW（愛知県半田市）<br/>循環流動層ボイラーの蒸気タービン式、2017年〜FIT<br/>チップ＋PKS、西垣林業が国産チップの主な供給元<br/>（供給拠点は不明）、段戸で分収造林（60年）"]
+    marutapia -.->|"チップ供給？拠点は未確認"| summit
     tokuda -.-> sakurai["桜井の木材市場<br/>大手製材所"]
     yamamoto["山本製材所（神末）<br/>稼働状況・量は不明"]
     forest -.-> yamamoto
@@ -117,7 +119,7 @@ flowchart TD
     classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
 
     class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi,udacoop known
-    class bulk,marutapia unknown
+    class bulk,marutapia,summit unknown
     class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi,yoshino,narafee,sojitz unknown
     class chp,dc,grid,dry,compute,gate,machine future
 ```
@@ -137,6 +139,7 @@ flowchart TD
 11. **奈良の組合は吉野発電所(6.5MW)の共同パートナー?** 組合が設立に関与したが御杖村から遠い。組合ルートは集荷調整手数料を取るか(双日建材がシン・エナジー有田川発電所の唯一の燃料契約窓口、社長 坂下 勲)。Robの勘のみ。手数料水準と双日建材の条件を確認(角間氏経由)。自前のオープンゲート土場とするか検討。
 12. **組合と検討する提案：**オープンゲート土場、共有ハーベスタ、その所有者。
 13. **美杉のラベルなしバルク材とマルタピアのチップ：**美杉のB/C/D材らしい材は最終的にどこへ行くのか？ マルタピアのチップの販売先・価格は？ 御杖の材を受けるか？ 櫻井様・海住様に確認。
+14. **サミット半田パワー（75MW、ボイラー式）：**西垣林業が国産チップの主な供給元。どの拠点が、どの価格・仕様で供給しているか？ 御杖のような小規模供給者の余地は？ 当方の50kWe CHPとは規模が違う。
 
 ## この図に含めていないもの（別資料に記載）
 

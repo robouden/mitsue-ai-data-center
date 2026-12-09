@@ -1,4 +1,4 @@
-<p align="right">Version: v0.3 | Last modified: 2026-12-09</p>
+<p align="right">Version: v0.4 | Last modified: 2026-12-09</p>
 
 # Note: Nishigaki Ringyo (西垣林業株式会社) financial report
 
@@ -22,6 +22,13 @@
 - Nishigaki says its chips go to paper pulp, wood building materials and biomass-power fuel ([page](https://nishigaki-lumber.co.jp/kokusan/)). No named buyer, volume or price found.
 - Distance to Mitsue: roughly 40-60 km by road (my guess, not measured).
 - Ask Sakurai-san: who buys the chips, how far, what price, would they take Mitsue wood.
+
+**Summit Handa Power (サミット半田パワー), found 2026-12-09:** big chip buyer tied to Nishigaki.
+- 75 MW biomass plant, 半田市 (Aichi), on 衣浦港; commercial operation 2017-06-20; FIT for 20 years; cost ~¥25B; owner Summit Energy (Sumitomo Corp group). Boiler type: circulating fluidised bed (CFB) with a reheat steam turbine, built by Sumitomo Heavy Industries ([SHI](https://www.shi.co.jp/info/2015/6kgpsq0000001wiv.html)). It is a large steam-boiler plant, not gasification.
+- Fuel: mainly wood chips and PKS (palm kernel shell), some coal as auxiliary, bought by Sumitomo Corp from Japan and abroad ([Sumitomo](https://www.sumitomocorp.com/ja/jp/business/case/group/cc-30482)). No wood pellets found for Handa; its sister plant Summit Sakata (50 MW) uses pellets.
+- Nishigaki is the main supplier of domestic wood chips to Handa and Sakata ([Summit Energy](https://www.summit-energy.co.jp/news/press-release/8511.html)). Which Nishigaki site makes the chips (Marutapia? Sakurai? Toyota?) is not stated.
+- 2021-12-09: Summit Handa Power + Nishigaki signed a 60-year commemorative 分収造林 with the Forest Agency: Dando National Forest (Shitara, Aichi), 5.37 ha sugi. Thinnings are meant as fuel. Volunteer planting 2022-06-11 ([report](https://www.summit-handa-power.co.jp/news/news-988/)).
+- Why it matters: 75 MW is huge next to a 50 kWe Mitsue CHP. Mitsue's C/D wood is a rounding error for it, and Nishigaki already has this outlet, so Mitsue is not a rival at that scale. But it gives Nishigaki a chip buyer with a posted-price model we could ask about, and shows what a scaled "organiser" channel looks like (compare Sojitz/SymEnergy).
 
 **To do:**
 1. Identify where the ¥300 report is sold (Rob to confirm which service).
