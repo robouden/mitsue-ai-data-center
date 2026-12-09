@@ -1,0 +1,48 @@
+<!doctype html>
+<meta charset="utf-8"><title>Parcel map: Mitsue / Soni / Haibara</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+html,body,#m{height:100%;margin:0}
+#p{position:absolute;z-index:1000;top:10px;right:10px;background:#fff;padding:8px 10px;font:13px sans-serif;border-radius:6px;max-width:260px}
+#p input[type=text]{width:100%;box-sizing:border-box;margin-top:6px}
+</style>
+<div id="m"></div>
+<div id="p">
+ <label><input type="checkbox" id="mitsue" checked> 御杖村</label>
+ <label><input type="checkbox" id="soni" checked> 曽爾村</label>
+ <label><input type="checkbox" id="haibara"> 榛原 (large)</label>
+ <input type="text" id="q" placeholder="大字 / 地番 (e.g. 神末 1988)">
+ <div id="s"></div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const map=L.map('m',{preferCanvas:true}).setView([34.50,136.15],11);
+L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg',{maxZoom:18,attribution:'GSI'}).addTo(map);
+const col={mitsue:'#ff0',soni:'#0ff',haibara:'#f80'},layers={},owners={};
+const key=(o,c)=>o.replace(/^大字/,'')+' '+c;
+// optional owners.csv: oaza,chiban,owner,note  (NOT committed; private)
+fetch('owners.csv').then(r=>r.ok?r.text():'').then(t=>t.trim().split('\n').slice(1).forEach(l=>{
+  const [o,c,w,n]=l.split(',');owners[key(o,c)]={w,n};})).catch(()=>{});
+async function load(k){
+  if(layers[k])return layers[k];
+  const g=await (await fetch(k+'.geojson')).json();
+  layers[k]=L.geoJSON(g,{style:{color:col[k],weight:1,fillOpacity:.05},
+    onEachFeature:(f,l)=>l.on('click',()=>{const p=f.properties,o=owners[key(p.oaza,p.chiban)];
+      l.bindPopup(`${p.oaza} ${p.chiban}<br>精度 ${p.acc}<br>owner: ${o?o.w:'(none loaded)'}`).openPopup();})});
+  return layers[k];
+}
+for(const k of Object.keys(col)){
+  const cb=document.getElementById(k);
+  const go=async()=>{const l=await load(k);cb.checked?l.addTo(map):map.removeLayer(l)};
+  cb.onchange=go; if(cb.checked)go();
+}
+document.getElementById('q').onkeydown=async e=>{
+  if(e.key!=='Enter')return;
+  const t=e.target.value.trim().split(/\s+/),[a,b]=[t[0],t[1]];let hit;
+  for(const k in layers)layers[k].eachLayer(l=>{const p=l.feature.properties;
+    if(!hit&&p.oaza.includes(a)&&(!b||p.chiban===b))hit=l;});
+  document.getElementById('s').textContent=hit?'found':'not found (is layer on?)';
+  if(hit){map.fitBounds(hit.getBounds(),{maxZoom:18});hit.setStyle({color:'red',weight:3});hit.openPopup?.();}
+};
+</script>

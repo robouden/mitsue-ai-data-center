@@ -20,3 +20,8 @@ docs/outreach/sansei_meeting_package_2026-10-22/
 docs/private/
 research/uda_city/org/
 research/uda_city/scan-*/
+
+# Landowner map: large downloaded/derived data (regenerable)
+data/landowner-map/src/
+data/landowner-map/*.gpkg
+data/landowner-map/haibara.geojson
