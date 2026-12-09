@@ -1,5 +1,5 @@
 with in th block more ditribtaed vertically?
-<!-- Version: v1.12 | Last modified: 2026-12-09 -->
+<!-- Version: v1.13 | Last modified: 2026-12-09 -->
 
 # Mitsue Forest Supply Chain — What We Currently Have
 
@@ -70,6 +70,11 @@ flowchart TD
     yamaguchi --> misugi
     udacoop["宇陀市森林組合 Uda coop (辻本 Tsujimoto)<br/>seen buying logs at Misugi market<br/>2026-12-08 (Rob saw);<br/>own sawmill + 熱圧密 plant;<br/>volume and grades unknown"]
     misugi -->|"auction purchase"| udacoop
+    bulk["Unlabelled bulk wood at Misugi<br/>looks like B/C/D grade (Rob, 2026-12-08);<br/>only a small part sold that day;<br/>destination unknown"]
+    misugi -.-> bulk
+    marutapia["マルタピア Marutapia, Iga (Nishigaki Mie office)<br/>log market + chip affiliate, since 2021;<br/>chip buyers, volume, price unknown;<br/>~40-60 km from Mitsue (rough guess)"]
+    misugi -.->|"same owner"| marutapia
+    marutapia -.->|"competes for same C/D wood?"| gCD
     tokuda -.-> sakurai["Sakurai timber market<br/>and large sawmills"]
     yamamoto["山本製材所 sawmill, 神末<br/>status and volume unknown"]
     forest -.-> yamamoto
@@ -116,6 +121,7 @@ flowchart TD
     classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
 
     class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi,udacoop known
+    class bulk,marutapia unknown
     class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi,yoshino,narafee,sojitz unknown
     class chp,dc,grid,dry,compute,gate,machine future
 ```
@@ -134,6 +140,7 @@ flowchart TD
 10. **B-grade destination** (plywood buyer or CHP fuel) sets real CHP fuel volume.
 11. **Nara coop as co-partner of Yoshino (6.5 MW)?** Coops co-founded the plant but it is far from Mitsue. Does the Nara coop channel charge an organising fee (cf. 双日建材 Sojitz Building Materials, sole fuel-contract organiser for the SymEnergy Aritagawa plant; president 坂下 勲 researched 2026-11-25, no personal or fee info found; intro via Kadoma drafted in Gmail, unsent)? Gut feeling only; ask fee level, who organises, and Sojitz BM's terms (ask Sakashita-san via Kadoma-san). Also decide whether to join that channel or run our own gate yard.
 12. **Proposals to test with the coop:** open-gate yard, shared harvester and who owns it.
+13. **Misugi bulk wood and Marutapia chips:** what happens to the unlabelled B/C/D wood at Misugi? Who buys Marutapia's chips, where, at what price, and would they take Mitsue wood? Ask Sakurai-san / Kaiju-san.
 
 ## Not shown here (separate, sourced elsewhere)
 

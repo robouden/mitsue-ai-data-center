@@ -1,4 +1,4 @@
-<!-- Version: v1.10 | Last modified: 2026-12-09 -->
+<!-- Version: v1.11 | Last modified: 2026-12-09 -->
 
 # 御杖村の森林・木材の流れ ― 現在わかっていること
 
@@ -66,6 +66,11 @@ flowchart TD
     yamaguchi --> misugi
     udacoop["宇陀市森林組合（辻本氏）<br/>2026-12-08 美杉市場で<br/>丸太を購入する姿を確認（Rob目撃）<br/>自社製材＋熱圧密工場<br/>量・等級は不明"]
     misugi -->|"競りで購入"| udacoop
+    bulk["美杉のラベルなしバルク材<br/>B/C/D材らしい（Rob目撃 2026-12-08）<br/>当日売れたのは一部のみ<br/>行き先不明"]
+    misugi -.-> bulk
+    marutapia["マルタピア（伊賀市・西垣林業三重事業所）<br/>原木市場＋チップ関連会社、2021年〜<br/>チップの販売先・量・価格は不明<br/>御杖から約40〜60km（概算）"]
+    misugi -.->|"同一所有者"| marutapia
+    marutapia -.->|"同じC/D材を取り合う？"| gCD
     tokuda -.-> sakurai["桜井の木材市場<br/>大手製材所"]
     yamamoto["山本製材所（神末）<br/>稼働状況・量は不明"]
     forest -.-> yamamoto
@@ -112,6 +117,7 @@ flowchart TD
     classDef future fill:#3a4f7a,stroke:#22315c,stroke-width:1.4px,color:#ffffff,stroke-dasharray:5 4
 
     class own1,forest,coopcrew,yamaguchi,tokuda,leftover,mill,gA,gB,gCD,misugi,udacoop known
+    class bulk,marutapia unknown
     class own2,own3,vh,iino,otherindep,miesup,corps,loan,sawmkt,sakurai,yamamoto,plymkt,niwa,onsen,othersup,yamauchi,yoshino,narafee,sojitz unknown
     class chp,dc,grid,dry,compute,gate,machine future
 ```
@@ -130,6 +136,7 @@ flowchart TD
 10. **B材の行き先**（合板か、CHP燃料か）で実際のCHP燃料量が変わる。
 11. **奈良の組合は吉野発電所(6.5MW)の共同パートナー?** 組合が設立に関与したが御杖村から遠い。組合ルートは集荷調整手数料を取るか(双日建材がシン・エナジー有田川発電所の唯一の燃料契約窓口、社長 坂下 勲)。Robの勘のみ。手数料水準と双日建材の条件を確認(角間氏経由)。自前のオープンゲート土場とするか検討。
 12. **組合と検討する提案：**オープンゲート土場、共有ハーベスタ、その所有者。
+13. **美杉のラベルなしバルク材とマルタピアのチップ：**美杉のB/C/D材らしい材は最終的にどこへ行くのか？ マルタピアのチップの販売先・価格は？ 御杖の材を受けるか？ 櫻井様・海住様に確認。
 
 ## この図に含めていないもの（別資料に記載）
 
