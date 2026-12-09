@@ -1,4 +1,4 @@
-<p align="right">Version: v0.4 | Last modified: 2026-12-09</p>
+<p align="right">Version: v0.5 | Last modified: 2026-12-09</p>
 
 # Note: Nishigaki Ringyo (西垣林業株式会社) financial report
 
@@ -28,7 +28,7 @@
 - Fuel: mainly wood chips and PKS (palm kernel shell), some coal as auxiliary, bought by Sumitomo Corp from Japan and abroad ([Sumitomo](https://www.sumitomocorp.com/ja/jp/business/case/group/cc-30482)). No wood pellets found for Handa; its sister plant Summit Sakata (50 MW) uses pellets.
 - Nishigaki is the main supplier of domestic wood chips to Handa and Sakata ([Summit Energy](https://www.summit-energy.co.jp/news/press-release/8511.html)). Which Nishigaki site makes the chips (Marutapia? Sakurai? Toyota?) is not stated.
 - 2021-12-09: Summit Handa Power + Nishigaki signed a 60-year commemorative 分収造林 with the Forest Agency: Dando National Forest (Shitara, Aichi), 5.37 ha sugi. Thinnings are meant as fuel. Volunteer planting 2022-06-11 ([report](https://www.summit-handa-power.co.jp/news/news-988/)).
-- Why it matters: 75 MW is huge next to a 50 kWe Mitsue CHP. Mitsue's C/D wood is a rounding error for it, and Nishigaki already has this outlet, so Mitsue is not a rival at that scale. But it gives Nishigaki a chip buyer with a posted-price model we could ask about, and shows what a scaled "organiser" channel looks like (compare Sojitz/SymEnergy).
+- Why it matters: 75 MW is huge next to Mitsue: ~1,500x the 50 kWe prototype and ~75x the 1 MWe target (scaled up in F60-class units of ~80 kWe, see chp maker shortlist). Even the 1 MWe target needs only ~1/75 of its fuel, and Nishigaki already has this outlet, so Mitsue is not a rival at that scale. But it gives Nishigaki a chip buyer with a posted-price model we could ask about, and shows what a scaled "organiser" channel looks like (compare Sojitz/SymEnergy).
 
 **To do:**
 1. Identify where the ¥300 report is sold (Rob to confirm which service).

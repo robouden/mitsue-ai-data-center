@@ -1,5 +1,5 @@
 with in th block more ditribtaed vertically?
-<!-- Version: v1.14 | Last modified: 2026-12-09 -->
+<!-- Version: v1.15 | Last modified: 2026-12-09 -->
 
 # Mitsue Forest Supply Chain — What We Currently Have
 
@@ -143,7 +143,7 @@ flowchart TD
 11. **Nara coop as co-partner of Yoshino (6.5 MW)?** Coops co-founded the plant but it is far from Mitsue. Does the Nara coop channel charge an organising fee (cf. 双日建材 Sojitz Building Materials, sole fuel-contract organiser for the SymEnergy Aritagawa plant; president 坂下 勲 researched 2026-11-25, no personal or fee info found; intro via Kadoma drafted in Gmail, unsent)? Gut feeling only; ask fee level, who organises, and Sojitz BM's terms (ask Sakashita-san via Kadoma-san). Also decide whether to join that channel or run our own gate yard.
 12. **Proposals to test with the coop:** open-gate yard, shared harvester and who owns it.
 13. **Misugi bulk wood and Marutapia chips:** what happens to the unlabelled B/C/D wood at Misugi? Who buys Marutapia's chips, where, at what price, and would they take Mitsue wood? Ask Sakurai-san / Kaiju-san.
-14. **Summit Handa Power (75 MW, boiler type)?** Nishigaki is its main domestic chip supplier. Which Nishigaki site makes the chips, at what price and spec, and is there room for small-volume suppliers like Mitsue? Different scale from our 50 kWe CHP.
+14. **Summit Handa Power (75 MW, boiler type)?** Nishigaki is its main domestic chip supplier. Which Nishigaki site makes the chips, at what price and spec, and is there room for small-volume suppliers like Mitsue? Very different scale: our target is ~1 MWe (50 kWe prototype first), ~1/75 of Handa.
 
 ## Not shown here (separate, sourced elsewhere)
 
