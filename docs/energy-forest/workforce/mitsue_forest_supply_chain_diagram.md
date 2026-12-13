@@ -1,5 +1,5 @@
 with in th block more ditribtaed vertically?
-<!-- Version: v1.17 | Last modified: 2026-12-13 -->
+<!-- Version: v1.18 | Last modified: 2026-12-13 -->
 
 # Mitsue Forest Supply Chain — What We Currently Have
 
@@ -70,7 +70,7 @@ flowchart TD
     yamaguchi --> misugi
     udacoop["宇陀市森林組合 Uda coop (辻本 Tsujimoto)<br/>seen buying logs at Misugi market<br/>2026-12-08 (Rob saw);<br/>own sawmill + 熱圧密 plant;<br/>volume and grades unknown"]
     misugi -->|"auction purchase"| udacoop
-    bulk["Unlabelled bulk wood at Misugi<br/>looks like B/C/D grade (Rob, 2026-12-08);<br/>only a small part sold that day;<br/>destination unknown"]
+    bulk["Unlabelled bulk wood at Misugi<br/>looks like B/C/D grade (Rob, 2026-12-08);<br/>only a small part sold that day;<br/>destination unknown;<br/>bulk selling/buying also happens<br/>at this market (2026-12-13)"]
     misugi -.-> bulk
     marutapia["マルタピア Marutapia, Iga (Nishigaki Mie office)<br/>log market + chip affiliate, since 2021;<br/>chip buyers, volume, price unknown;<br/>~40-60 km from Mitsue (rough guess)"]
     misugi -.->|"same owner"| marutapia
