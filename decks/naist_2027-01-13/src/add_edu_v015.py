@@ -38,21 +38,50 @@ def geom(el, x, y, w, h):
 for nm in ("Connector 12", "TextBox 13", "TextBox 14"):
     for e in els[nm]: tree.remove(e)
 settext(els["TextBox 9"][0], "Community and learning · 地域と学び")
-settext(els["TextBox 10"][0], "The same computer can serve the village office and teach its children.", sz=4400)
+settext(els["TextBox 10"][0], "The same computer also serves the village and its children.", sz=4400)
 settext(els["TextBox 12"][0], "Sources: project docs: village office local-AI one-pager (v1.1); school tree-survey proposal (v1.4); live app trees.mitsue.it. Plans, not results.")
 stamp = next(e for e in tree if e.tag == P + "sp" and e.find(".//" + A + "t") is not None and e.find(".//" + A + "t").text == "電")
 stamp.find(".//" + A + "t").text = "学"
 
-cols = [("AI for the village office", "A free, open AI model runs inside the village, so resident, tax and welfare data never leave Mitsue. It drafts notices and grant applications, summarises assembly minutes, translates for visitors, and answers common questions. Needs only 1–2 GPUs (about 2–6 kW), and no fee per question. A person checks every result."),
-        ("Students map the trees", "Children use a tablet app (live now at trees.mitsue.it) and a printed field guide to identify, photograph and map Mitsue’s native trees. The local AI could suggest species and check records (an idea, not built yet). Their names stay on every tree they log, and the records feed the village tree map and replanting plan."),
-        ("Learning from their own forest", "Mapping the trees shows students how their environment and their lives are connected: the forest, the wood, the energy, and the computer that helps them learn. They become the village’s young forest scientists, and the village gets data it does not have today.")]
-BW = 5000000; GAP = 820000; X0 = 822960; Y1 = 3500000
-for i, (h, b) in enumerate(cols):
+from pptx.util import Emu, Pt
+from pptx.dml.color import RGBColor
+from pptx.enum.shapes import MSO_SHAPE
+from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
+cols = [("AI for the village office", "Open AI, run inside Mitsue. Resident data never leaves. No fee per question.", "old_school.jpg"),
+        ("Students map the trees", "Tablet app and field guide. Photo, GPS and the child’s name on every tree.", "app_screenshot_top.png"),
+        ("Learning from their forest", "Students see how forest, wood, energy and their lives connect.", "sugi_rice_field.jpg")]
+BW = 5000000; GAP = 820000; X0 = 822960; PY = 3250000; PH = 2750000
+for i, (h, b, img) in enumerate(cols):
     x = X0 + i * (BW + GAP)
-    t = els["TextBox 34"][i]; settext(t, h, sz=2600, anchor="t"); geom(t, x, Y1, BW, 600000)
-    q = els["TextBox 16"][i]; settext(q, b, sz=1800); geom(q, x, Y1 + 800000, BW, 4000000)
-settext(els["TextBox 30"][0], "Status: the village-office AI is a pilot proposal and the school tree-survey proposal is written; no class has started yet. Both would run on the same small data center.", sz=1500)
-geom(els["TextBox 30"][0], 822960, 8600000, 16641720, 700000)
+    pic = new.shapes.add_picture(os.path.join(H, "img", img), Emu(x), Emu(PY))
+    # crop to BW x PH (cover)
+    iw, ih = pic.image.size; tr, cr = BW / PH, iw / ih
+    if cr > tr: d = (1 - tr / cr) / 2; pic.crop_left = d; pic.crop_right = d
+    else: d = (1 - cr / tr) / 2; pic.crop_top = 0 if img.startswith("app") else d; pic.crop_bottom = d * 2 if img.startswith("app") else d
+    pic.left, pic.top, pic.width, pic.height = Emu(x), Emu(PY), Emu(BW), Emu(PH)
+    pic.line.color.rgb = RGBColor(0xD8, 0xD2, 0xC5); pic.line.width = Pt(2)
+    t = els["TextBox 34"][i]; settext(t, h, sz=2600, anchor="t"); geom(t, x, PY + PH + 150000, BW, 600000)
+    q = els["TextBox 16"][i]; settext(q, b, sz=1800); geom(q, x, PY + PH + 800000, BW, 1100000)
+# flow strip: Forest -> Wood -> Energy -> AI -> Learning
+chips = ["Forest", "Wood", "Energy", "AI", "Learning"]
+CW = 2300000; CG = 700000; CY = 8650000; CH = 560000
+total = len(chips) * CW + (len(chips) - 1) * CG; cx0 = (18288000 - total) // 2
+for k, c in enumerate(chips):
+    x = cx0 + k * (CW + CG)
+    sh = new.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Emu(x), Emu(CY), Emu(CW), Emu(CH))
+    sh.fill.solid(); sh.fill.fore_color.rgb = RGBColor(0x1F, 0x34, 0x23) if k < 4 else RGBColor(0x9D, 0x6F, 0x48)
+    sh.line.fill.background()
+    tf = sh.text_frame; tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    r = tf.paragraphs[0].add_run(); r.text = c; r.font.size = Pt(20); r.font.name = "IBM Plex Sans"; r.font.color.rgb = RGBColor(0xF5, 0xF1, 0xEA)
+    tf.paragraphs[0].alignment = PP_ALIGN.CENTER
+    if k < len(chips) - 1:
+        ar = new.shapes.add_textbox(Emu(x + CW), Emu(CY), Emu(CG), Emu(CH))
+        ar.text_frame.vertical_anchor = MSO_ANCHOR.MIDDLE
+        rr = ar.text_frame.paragraphs[0].add_run(); rr.text = "→"; rr.font.size = Pt(26); rr.font.color.rgb = RGBColor(0x9D, 0x6F, 0x48)
+        ar.text_frame.paragraphs[0].alignment = PP_ALIGN.CENTER
+tree.remove(els["TextBox 30"][0])
+for sh in list(new.shapes):
+    pass
 new.notes_slide.notes_text_frame.text = (
     "(~2 min) COMMUNITY AND EDUCATION. The data center is not only a financial tool. "
     "1) Village office: open-weight AI running locally. Personal data (resident records, tax, welfare) legally cannot go to overseas cloud AI, which is why many small municipalities are stuck. Local = data stays in Mitsue, no per-query fee (power is local). Uses: public notices, grant applications, assembly minutes, translation, FAQ. 1-2 GPUs, about 2-6 kW. Needs an access policy and a human to check every answer. "
