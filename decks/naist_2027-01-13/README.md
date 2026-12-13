@@ -1,3 +1,5 @@
+`Mitsue_NAIST_Seminar_v0.14.pptx` / `.pdf` = v0.13 + new slide 16 "AI data center" (Rob's part, after Energy): same kWh is ¥30-40 as grid power vs ¥190-650 as compute (6-20x gross), steady 24/7 customer, FIT/FIP tariff risk (the ¥40 FIT can change; plants of 1 MW or more are FIP-only), plus an honest caveat (6-20x is gross; break-even utilisation ~45-70% after GPU capex; pilot DC ~18 kW = ~2% of plant). 19 slides; counters and progress bar updated. Build: `python3 src/add_dc_v014.py`. Sources: docs/energy-forest/economics/mitsue_fit_grid_check.md, docs/strategy/mitsue_revenue_model_jp.md §1a. Open: confirm FY2026 biomass FIT/FIP figures before the talk.
+
 `Mitsue_NAIST_Seminar_v0.12.pptx` / `.pdf` = v0.11 + closing slide: OMU logo replaced by Osaka University logo (Tanaka and Dome are Osaka University), Inochi Forum logo added. Build: `python3 src/edit_v012.py` (from v0.11). Logos from Wikimedia Commons / inochi-forum.org.
 
 <p align="right">Version: v0.10 | Last modified: 2026-12-10</p>
