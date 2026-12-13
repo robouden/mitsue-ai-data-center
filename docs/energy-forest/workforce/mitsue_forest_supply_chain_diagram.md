@@ -1,4 +1,3 @@
-with in th block more ditribtaed vertically?
 <!-- Version: v1.18 | Last modified: 2026-12-13 -->
 
 # Mitsue Forest Supply Chain — What We Currently Have
