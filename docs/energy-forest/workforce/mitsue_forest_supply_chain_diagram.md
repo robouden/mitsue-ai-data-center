@@ -1,5 +1,5 @@
 with in th block more ditribtaed vertically?
-<!-- Version: v1.15 | Last modified: 2026-12-09 -->
+<!-- Version: v1.16 | Last modified: 2026-12-13 -->
 
 # Mitsue Forest Supply Chain — What We Currently Have
 
@@ -81,8 +81,8 @@ flowchart TD
     yamamoto["山本製材所 sawmill, 神末<br/>status and volume unknown"]
     forest -.-> yamamoto
 
-    niwa["丹羽製材 Niwa mill<br/>existing pulp-chip buyer -<br/>wrong spec for CHP fuel"]
-    coopcrew -.-> niwa
+    niwa["丹羽製材 Niwa mill<br/>existing pulp-chip buyer -<br/>wrong spec for CHP fuel;<br/>buys wood ONLY at Misugi market<br/>(Niwa-san, 2026-12-13)"]
+    misugi -->|"his only wood source"| niwa
 
     mill --> gA["A材 sawlog ~22%"]
     mill --> gB["B材 plywood-grade ~54%<br/>contested"]

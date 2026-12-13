@@ -1,4 +1,4 @@
-<!-- Version: v0.1 | Last modified: 2026-11-19 -->
+<!-- Version: v0.2 | Last modified: 2026-12-13 -->
 <style>
   html { font-size: 10.5px !important; }
   body { line-height: 1.35 !important; }
@@ -39,6 +39,8 @@
 3. If a buyer existed close to Mitsue, would you be interested in supplying fuel chips or logs?
 4. What decides whether a harvest pays (roads, distance, price, labour)?
 5. Are there other local forestry operators you could introduce me to?
+6. Do you cut inside Mitsue, or mostly in Mie and around Sakurai?
+7. Do you sell C/D wood or chips to Niwa (丹羽製材), or only to the Sakurai market? Do you also use the Misugi market?
 
 ## 4. A personal note
 

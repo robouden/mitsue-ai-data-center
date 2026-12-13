@@ -1,4 +1,4 @@
-<!-- Version: v1.13 | Last modified: 2026-12-09 -->
+<!-- Version: v1.14 | Last modified: 2026-12-13 -->
 
 # 御杖村の森林・木材の流れ ― 現在わかっていること
 
@@ -77,8 +77,8 @@ flowchart TD
     yamamoto["山本製材所（神末）<br/>稼働状況・量は不明"]
     forest -.-> yamamoto
 
-    niwa["丹羽製材<br/>既存のパルプ用チップ購入先<br/>CHP燃料としては仕様が不適合"]
-    coopcrew -.-> niwa
+    niwa["丹羽製材<br/>既存のパルプ用チップ購入先<br/>CHP燃料としては仕様が不適合<br/>木材は美杉市場のみから購入<br/>（丹羽氏、2026-12-13）"]
+    misugi -->|"唯一の仕入先"| niwa
 
     mill --> gA["A材 製材用 約22%"]
     mill --> gB["B材 合板用 約54%<br/>行き先未定"]
