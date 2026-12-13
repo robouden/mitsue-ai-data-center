@@ -1,4 +1,4 @@
-<!-- Version: v1.14 | Last modified: 2026-12-13 -->
+<!-- Version: v1.15 | Last modified: 2026-12-13 -->
 
 # 御杖村の森林・木材の流れ ― 現在わかっていること
 
@@ -62,7 +62,7 @@ flowchart TD
     machine -.-> iino
     vh -.-> machine
 
-    misugi["美杉の原木市場（西垣林業）<br/>本人の丸太の販売先"]
+    misugi["美杉の原木市場（西垣林業）<br/>本人の丸太の販売先<br/>C/D材も供給（2026-12-13）"]
     yamaguchi --> misugi
     udacoop["宇陀市森林組合（辻本氏）<br/>2026-12-08 美杉市場で<br/>丸太を購入する姿を確認（Rob目撃）<br/>自社製材＋熱圧密工場<br/>量・等級は不明"]
     misugi -->|"競りで購入"| udacoop

@@ -1,5 +1,5 @@
 with in th block more ditribtaed vertically?
-<!-- Version: v1.16 | Last modified: 2026-12-13 -->
+<!-- Version: v1.17 | Last modified: 2026-12-13 -->
 
 # Mitsue Forest Supply Chain — What We Currently Have
 
@@ -66,7 +66,7 @@ flowchart TD
     machine -.-> iino
     vh -.-> machine
 
-    misugi["Misugi log market 西垣林業<br/>buys his logs"]
+    misugi["Misugi log market 西垣林業<br/>buys his logs;<br/>also supplies C/D wood (2026-12-13)"]
     yamaguchi --> misugi
     udacoop["宇陀市森林組合 Uda coop (辻本 Tsujimoto)<br/>seen buying logs at Misugi market<br/>2026-12-08 (Rob saw);<br/>own sawmill + 熱圧密 plant;<br/>volume and grades unknown"]
     misugi -->|"auction purchase"| udacoop
