@@ -1,4 +1,4 @@
-<!-- Version: v1.10 | Last modified: 2026-11-24 -->
+<!-- Version: v1.11 | Last modified: 2026-12-29 -->
 
 # Biomass CHP — Maker Shortlist
 
@@ -131,10 +131,9 @@ for visibility, but the working pilot itself sits at Local Forestry Partner.)
 
 ## Fuel chippers — sized to each CHP tier
 
-Fuel spec: **non-construction-grade wood only** — thinnings, branches, bark, slabwood, reject logs
-(see [[project_sugano_fuel_partner]]'s cascading-use model with 丹羽製材, whose *existing* chipper
-makes pulp/paper chips and is NG for fuel — a separate fuel-spec chipper is needed either way).
-Fuel-grade chip spec: <20% moisture after drying, no strict size-grading (unlike pulp chips).
+Fuel spec: **non-construction-grade wood only** — thinnings, branches, bark, slabwood, reject logs.
+The project chips its own fuel at the plant yard; 丹羽製材 (Niwa) is not part of the plan (2026-12-29).
+Fuel-grade chip spec: <20% moisture after drying. Confirm the chip size and fines limit with the CHP maker.
 
 Tonnage benchmark: [[reference_mishima_fukushima_chp]]'s scenario figure (simulation, not an
 installed unit — NIES confirmed 2026-09-07) is **~750 t/yr per 50 kWe**.
@@ -148,21 +147,22 @@ inquiry drafted, see `mitsue_email_fujitakk_abukuma_chp_inquiry.md`.
 | CHP tier | Approx. fuel demand | Chipper class needed | Example models found | Price |
 |---|---|---|---|---|
 | **Tier A prototype** (10–20 kWe) | ~150–300 t/yr | Small tractor-mount / PTO or hand-fed | 富士テックス GS75G–GS126G (小型), or Kyoritz/Yamamoto small self-propelled | Small PTO unit (e.g. MKW-100, 18 HP tractor-mount): **¥390,000 new**. Small self-propelled diesel (used market): **¥400,000–650,000** (Yahoo Auctions closed-lot range). New small self-propelled: no confirmed list price found — expect roughly ¥1–3M range based on used-market floor, **unconfirmed, get a dealer quote**. |
-| **Tier B commercial** (1.2 MWe, ~18,000 t/yr scaled from Mishima ratio) | ~15,000–18,000 t/yr | Mid-size self-propelled (continuous-duty, ~100–150 HP class) | 富士テックス GS133GH / GS152GH / GS285D (中型) — no public price found | Not published — **request quote from Fujitex/フジテックス directly**; do not guess a figure for the RFQ stage. |
+| **Tier B commercial** (1.2 MWe, ~18,000 t/yr scaled from Mishima ratio) | ~15,000–18,000 t/yr (~15 t/h at 1,200 h/yr) | Stationary electric disc or drum chipper at the plant yard | 富士鋼業 King Chipper KCN480T (22 t/h max, logs to 45 cm, P32); 富士鋼業 SL1060R (30 t/h max, P45). Also ask 三蓉エンジニアリング SDC-600/800 and 諸岡 MC series (capacity not published) | Not published — request a quote (富士鋼業 054-643-3211) |
 | **Reference — industrial continuous-feed class** (for scale comparison, not a Mitsue-size recommendation) | 200–380 m³/h capacity | Track-mounted drum chippers | Morbark 4036 Track (200 m³/h, 765–800 HP, 25.8 t), Komptech Axtor (300 m³/h, 23 t), Pezzolato drum (up to 380 m³/h) | No prices published (imported industrial capital equipment, quote-only); shown only to illustrate that Tier B's tonnage does **not** require this class — a mid-size Japanese unit run on a normal work schedule (not 24/7) covers it. |
 
-**Bottom line on chipper price data:** like the CHP units themselves, essentially no manufacturer
-publishes a chipper list price in Japan — confirmed for Fujitex, Kyoritz/Yamabiko, and all imported
-industrial brands searched. The only two real figures found are the ¥390,000 tractor-mount unit and
-the ¥400–650k used-market range for small self-propelled units. **Next action: request quotes from
-Fujitex (中型 GS133GH/GS152GH) and confirm with 丹羽製材/Niwa-san whether a shared fuel chipper at
-Tier-B scale is realistic for their yard, or whether it should sit at 牛峠工場 instead.**
+**Bottom line on chipper price data:** essentially no manufacturer publishes a chipper list price in Japan —
+confirmed for Fujitex, Kyoritz/Yamabiko, and all imported industrial brands searched. The only two
+real figures found are the ¥390,000 tractor-mount unit and the ¥400–650k used-market range for small
+self-propelled units. **Next action: request a quote from 富士鋼業.** The Fujitex/大橋 GS133GH,
+GS152GH and GS285D listed here before handle only about 3–5.5 m³/h and are too small for Tier B.
+Capacities are from the JWBA chipper list (2019-05, https://jwba.or.jp/database/list-chipper/) and
+are maxima; confirm current models.
 
 ## Next steps
 - Pull the current **JWBA small-scale list** and confirm every kW figure above.
 - Decide the prototype path — option (a) / (b) / (c) — before requesting quotes.
-- Confirm **Sugano Organic site readiness** (space, siting consent from Tokuo Aomi) and the
-  chip-supply handshake with 丹羽製材 / the 牛峠工場 chipper.
+- Confirm **Sugano Organic site readiness** (space, siting consent from Tokuo Aomi) and where the
+  project's own chipper will sit.
 - Vendor/site-visit outreach already drafted in `mitsue_biomass_visit_request_emails.md`
   (中外炉 / 神鋼 / 静岡製機 / ネオナイト priority; Spanner / Burkhardt as imported benchmarks).
 
