@@ -1,4 +1,4 @@
-<!-- Version: v2.1 | Last modified: 2026-10-25 -->
+<!-- Version: v2.2 | Last modified: 2027-01-01 -->
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/robouden/mitsue-ai-data-center)
 
@@ -16,7 +16,7 @@
 | **Location**        | Mitsue Village, Nara Prefecture, Japan  |
 | **Initiated**       | April 2026                              |
 | **Horizon**         | 25 years                                |
-| **Current Phase**   | Phase 0 — Pre-Foundation (Apr–Dec 2026) |
+| **Current Phase**   | Phase 0 — Pre-Foundation (Apr 2026–Jun 2027) |
 | **Project Lead**    | Rob Oudendijk (YR-Design / Safecast)    |
 | **Document Status** | Working draft, July 17, 2026            |
 
@@ -81,11 +81,11 @@ The first three years are organised into five phases, each gated by an explicit 
 
 ```mermaid
 flowchart LR
-    P0["Phase 0<br/>Pre-Foundation<br/>Apr–Dec 2026"]
+    P0["Phase 0<br/>Pre-Foundation<br/>Apr 2026–Jun 2027"]
     P1["Phase 1<br/>Foundation<br/>Jan–Aug 27"]
     P2["Phase 2<br/>Pilot Design<br/>May 27–May 28"]
     P3["Phase 3<br/>Pilot Build<br/>May 28–Nov 29"]
-    P4["Phase 4<br/>Operate & Scale<br/>Feb 2030+"]
+    P4["Phase 4<br/>Operate & Scale<br/>Aug 2030+"]
 
     G1{{"Gate 1<br/>¥3–8M"}}
     G2{{"Gate 2<br/>¥30–50M"}}
@@ -120,11 +120,11 @@ flowchart LR
 
 | Phase                | Timeframe         | Focus                                                    | Indicative Budget     |
 | -------------------- | ----------------- | -------------------------------------------------------- | --------------------- |
-| 0. Pre-Foundation    | Apr–Dec 2026      | Local trust-building, founding team, draft charter       | ¥0–0.5M (self-funded) |
-| 1. Foundation        | Jan 2027–Aug 2027 | Legal entity, feasibility studies, professional advisors | ¥3–8M                 |
-| 2. Pilot Design      | Aug 2027–Aug 2028 | Detailed engineering, partnerships, permits              | ¥15–30M               |
-| 3. Pilot Build       | Aug 2028–Feb 2030 | First-stage construction, commissioning                  | ¥120–290M             |
-| 4. Operation & Scale | Feb 2030+         | Operations, monitoring, replication                      | Variable              |
+| 0. Pre-Foundation    | Apr 2026–Jun 2027      | Local trust-building, founding team, draft charter       | ¥0–0.5M (self-funded) |
+| 1. Foundation        | Jul 2027–Feb 2028 | Legal entity, feasibility studies, professional advisors | ¥3–8M                 |
+| 2. Pilot Design      | Feb 2028–Feb 2029 | Detailed engineering, partnerships, permits              | ¥15–30M               |
+| 3. Pilot Build       | Feb 2029–Aug 2030 | First-stage construction, commissioning                  | ¥120–290M             |
+| 4. Operation & Scale | Aug 2030+         | Operations, monitoring, replication                      | Variable              |
 
 Funding gates between phases are: **G1 ¥3–8M · G2 ¥30–50M · G3 ¥120–290M · G4 Operating revenue online**. Failure to clear a gate triggers a hold-and-re-pitch cycle rather than acceleration into an under-resourced phase.
 
@@ -134,7 +134,7 @@ A more detailed plan, including phase-by-phase deliverables, ROI framework, and 
 
 ## 6. Current Status — Phase 0
 
-**Period:** Apr–Dec 2026 · **Budget:** Self-funded · **Posture:** No public announcements, no press.
+**Period:** Apr 2026–Jun 2027 · **Budget:** Self-funded · **Posture:** No public announcements, no press.
 
 ### Completed
 
