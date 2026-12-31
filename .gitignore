@@ -25,3 +25,6 @@ research/uda_city/scan-*/
 data/landowner-map/src/
 data/landowner-map/*.gpkg
 data/landowner-map/haibara.geojson
+
+# Local only: field photos (GPS), site map of an unconfirmed owner, large Krita source
+docs/maps/
